@@ -1,633 +1,739 @@
-#EXTM3U
-#EXTINF:-1 tvg-chno="7" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/la7.svg" group-title="DTT Italia",LA7
-https://d15umi5iaezxgx.cloudfront.net/HBBTV/LA7/DASH/Live.mpd
-#EXTINF:-1 tvg-chno="7.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/la7it.svg" group-title="DTT Italia",LA7 - LA7 Eventi
-https://d15umi5iaezxgx.cloudfront.net/HBBTV/LA7FEED01/DASH/Live.mpd
-#EXTINF:-1 tvg-chno="8" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/tv8.svg" group-title="DTT Italia",TV8
-https://wp5-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09318/stb-dash-fhd-avc/SV09318.mpd?clearkeyPlayer.audioLanguage=it
-#EXTINF:-1 tvg-chno="9" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/nove.svg" group-title="DTT Italia",NOVE
-https://wp8-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09472/stb-dash-fhd-avc/SV09472.mpd
-#EXTINF:-1 tvg-chno="26" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/cielo.svg" group-title="DTT Italia",Cielo
-https://wp9-s-anp33343334-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09711/stb-dash-fhd-avc/SV09711.mpd?clearkeyPlayer.audioLanguage=it
-#EXTINF:-1 tvg-chno="28" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/tv2000.svg" group-title="DTT Italia",TV2000
-https://hls.live2.meride.tv/hls/live/2028947/pu934tjb/playlist.m3u8
-#EXTINF:-1 tvg-chno="29" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/la7cinema.svg" group-title="DTT Italia",LA7 Cinema
-https://d15umi5iaezxgx.cloudfront.net/HBBTV/LA7D/DASH/Live.mpd
-#EXTINF:-1 tvg-chno="31" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/realtime.svg" group-title="DTT Italia",Real Time
-https://wp3-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09319/stb-dash-fhd-avc/SV09319.mpd
-#EXTINF:-1 tvg-chno="32" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/qvc.svg" group-title="DTT Italia",QVC
+#EXTM3U x-tvg-url="https://www.open-epg.com/files/italy.xml.gz"
+#EXTINF:-1 tvg-id="Rai1.it@SD" tvg-chno="1" group-title="Nazionali",Rai 1 (1080p)
+http://team-tv.co:81/rai1/index.m3u8
+#EXTINF:-1 tvg-id="Rai1.it@SD" tvg-chno="1" group-title="Nazionali",Rai 1 (576p) [Geo-blocked]
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606803
+#EXTINF:-1 tvg-id="Rai1.it@SD" tvg-chno="1" group-title="Nazionali",Rai 1 (Geo) (576p)
+https://mediapolisevent.rai.it/relinker/relinkerServlet.htm?cont=2606803
+#EXTINF:-1 tvg-id="Rai1.it@HD" tvg-chno="1" group-title="Nazionali",Rai 1 HD (1080p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Rai2.it@SD" tvg-chno="2" group-title="Nazionali",Rai 2 (1080p)
+https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8
+#EXTINF:-1 tvg-id="Rai2.it@HD" tvg-chno="2" group-title="Nazionali",Rai 2 HD (720p)
+http://team-tv.co:81/rai2/index.m3u8
+#EXTINF:-1 tvg-id="Rai2.it@HD" tvg-chno="2" group-title="Nazionali",Rai 2 HD (720p)
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rai_due/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Rai3.it@HD" tvg-chno="3" group-title="Nazionali",Rai 3 (1080p)
+http://team-tv.co:81/rai3/index.m3u8
+#EXTINF:-1 tvg-id="Rai3.it@HD" tvg-chno="3" group-title="Nazionali",Rai 3 (1080p)
+https://d3k8wzt41aflvx.cloudfront.net/RAI3/Live.m3u8
+#EXTINF:-1 tvg-id="Rai3.it@HD" tvg-chno="3" group-title="Nazionali",Rai 3 (576p) [Geo-blocked]
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308709
+#EXTINF:-1 tvg-id="Rai3.it@HD" tvg-chno="3" group-title="Nazionali",Rai 3 (720p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_tre/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Rai3.it@BISFJK" tvg-chno="3" group-title="Nazionali",Rai 3 BIS FJK (408p)
+https://tgrfriulibis-live.akamaized.net/hls/live/2025579/tgrfriulibis/tgrfriulibis/playlist.m3u8
+#EXTINF:-1 tvg-id="Rai3.it@FriuliVeneziaGiulia" tvg-chno="3" group-title="Nazionali",Rai 3 Friuli Venezia Giulia (408p)
+https://tgrfriuli-live.akamaized.net/hls/live/2025564/tgrfriuli/tgrfriuli/playlist.m3u8
+#EXTINF:-1 tvg-id="Rai3.it@TrentinoAltoAdigeBolzano" tvg-chno="3" group-title="Nazionali",Rai 3 Trentino-Alto Adige Bolzano (408p)
+https://tgrbolzano-live.akamaized.net/hls/live/2025560/tgrbolzano/tgrbolzano/playlist.m3u8
+#EXTINF:-1 tvg-id="Rai3.it@TrentinoAltoAdigeTrento" tvg-chno="3" group-title="Nazionali",Rai 3 Trentino-Alto Adige Trento (408p)
+https://tgrtrento-live.akamaized.net/hls/live/2025575/tgrtrento/tgrtrento/playlist.m3u8
+#EXTINF:-1 tvg-id="Rete4.it@HD" tvg-chno="4" group-title="Nazionali",Rete 4 HD
+http://185.227.34.62/stream/14/index.m3u8
+#EXTINF:-1 tvg-id="Rete4.it@HD" tvg-chno="4" group-title="Nazionali",Rete 4 HD (720p)
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rete_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Canale5.it@SD" tvg-chno="5" group-title="Nazionali",Canale 5 [Geo-blocked]
+https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(C5)/index.m3u8
+#EXTINF:-1 tvg-id="Canale5.it@HD" tvg-chno="5" group-title="Nazionali",Canale 5 HD
+http://185.227.34.62/stream/17/index.m3u8
+#EXTINF:-1 tvg-id="Canale5.it@HD" tvg-chno="5" group-title="Nazionali",Canale 5 HD
+https://live02-seg.msf.cdn.mediaset.net/live/ch-c5/c5-clr.isml/index.m3u8
+#EXTINF:-1 tvg-id="Canale5.it@HD" tvg-chno="5" group-title="Nazionali",Canale 5 HD (1080p)
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Italia1.it@SD" tvg-chno="6" group-title="Nazionali",Italia 1 [Geo-blocked]
+https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(i1)/index.m3u8
+#EXTINF:-1 tvg-id="Italia1.it@HD" tvg-chno="6" group-title="Nazionali",Italia 1 HD
+http://185.227.34.62/stream/21/index.m3u8
+#EXTINF:-1 tvg-id="Italia1.it@HD" tvg-chno="6" group-title="Nazionali",Italia 1 HD (720p)
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="La7Cinema.it@HD" tvg-chno="7" group-title="Nazionali",La7 Cinema (720p)
+http://102.129.186.182:81/la7d/index.m3u8
+#EXTINF:-1 tvg-id="LA7.it@HD" tvg-chno="7" group-title="Nazionali",LA7 HD (1080p)
+https://d3k8wzt41aflvx.cloudfront.net/LA7HD/Live.m3u8
+#EXTINF:-1 tvg-id="LA7.it@HD" tvg-chno="7" group-title="Nazionali",LA7 HD (720p)
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/la_7/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TV8.it@SD" tvg-chno="8" group-title="Nazionali",TV8 (720p)
+http://102.129.186.182:81/tv8/index.m3u8
+#EXTINF:-1 tvg-id="Nove.it@SD" tvg-chno="9" group-title="Nazionali",Nove (1080p)
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="TeleMia.it@SD" tvg-chno="12" group-title="Calabria",TeleMia (576p)
+https://playerssl.telemia.tv/fileadmin/hls/TelemiaHD/telemia85_mediachunks.m3u8
+#EXTINF:-1 tvg-id="TeleMiaExtra.it@SD" tvg-chno="12" group-title="Calabria",TeleMia Extra (576p)
+https://playerssl.telemia.tv/fileadmin/hls/TelemiaExtra/telemiaextra_mediachunks.m3u8
+#EXTINF:-1 tvg-id="RTCTelecalabria.it@SD" tvg-chno="14" group-title="Calabria",RTC Telecalabria (720p) [Not 24/7]
+http://fl1.mediastreaming.it:1935/calabriachannel/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="RTCTelecalabria.it@SD" tvg-chno="14" group-title="Calabria",RTC Telecalabria (720p) [Not 24/7]
+https://w1.mediastreaming.it/calabriachannel/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="20.it@SD" tvg-chno="20" group-title="Nazionali",20 Mediaset [Geo-blocked]
+https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(lb)/index.m3u8
+#EXTINF:-1 tvg-id="Rai4.it@SD" tvg-chno="21" group-title="Nazionali",Rai 4 (576p)
+https://mediapolisevent.rai.it/relinker/relinkerServlet.htm?cont=746966
+#EXTINF:-1 tvg-id="Rai4.it@HD" tvg-chno="21" group-title="Nazionali",Rai 4 HD (720p)
+http://team-tv.co:81/rai4/index.m3u8
+#EXTINF:-1 tvg-id="Iris.it@SD" tvg-chno="22" group-title="Nazionali",Iris [Geo-blocked]
+https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(ki)/index.m3u8
+#EXTINF:-1 tvg-id="Iris.it@HD" tvg-chno="22" group-title="Nazionali",Iris HD (1080p)
+https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/index.m3u8
+#EXTINF:-1 tvg-id="Rai5.it@SD" tvg-chno="23" group-title="Nazionali",Rai 5 (576p)
+http://team-tv.co:81/rai5/index.m3u8
+#EXTINF:-1 tvg-id="RaiMovie.it@HD" tvg-chno="24" group-title="Nazionali",Rai Movie HD (1080p)
+http://team-tv.co:81/raimovie/index.m3u8
+#EXTINF:-1 tvg-id="RaiPremium.it@SD" tvg-chno="25" group-title="Nazionali",Rai Premium
+http://95.141.36.9:8080/stream/170/index.m3u8
+#EXTINF:-1 tvg-id="Twentyseven.it@HD" tvg-chno="27" group-title="Nazionali",Twentyseven HD (1080p) [Geo-blocked]
+https://live03-col.msf.cdn.mediaset.net/live/ch-ts/ts-clr.isml/manifest.mpd
+#EXTINF:-1 tvg-id="TV2000.it@SD" tvg-chno="28" group-title="Nazionali",TV 2000 (720p)
+https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
+#EXTINF:-1 tvg-id="LA7d.it@SD" tvg-chno="29" group-title="Nazionali",LA7d (720p)
+https://d15umi5iaezxgx.cloudfront.net/LA7D/CLN/HLS-B/Live.m3u8
+#EXTINF:-1 tvg-id="RealTime.it@SD" tvg-chno="31" group-title="Nazionali",Real Time (1080p)
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="RealTime.it@HD" tvg-chno="31" group-title="Nazionali",Real Time HD (720p)
+http://102.129.186.182:81/realtime/index.m3u8
+#EXTINF:-1 tvg-id="QVC.it@SD" tvg-chno="32" group-title="Nazionali",QVC Italia (540p)
 https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8
-#EXTINF:-1 tvg-chno="33" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/foodnetwork.svg" group-title="DTT Italia",Food Network
-https://wp7-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09716/stb-dash-fhd-avc/SV09716.mpd
-#EXTINF:-1 tvg-chno="36" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/rtl.svg" group-title="DTT Italia",RTL 102.5
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist.m3u8
-#EXTINF:-1 tvg-chno="38" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/giallo.svg" group-title="DTT Italia",Giallo
-https://wp6-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09717/stb-dash-fhd-avc/SV09717.mpd
-#EXTINF:-1 tvg-chno="47" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/super.svg" group-title="DTT Italia",Super!
-https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist_dvr.m3u8
-#EXTINF:-1 tvg-chno="52" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/dmax.svg" group-title="DTT Italia",DMAX
-https://wp8-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09713/stb-dash-fhd-avc/SV09713.mpd
-#EXTINF:-1 tvg-chno="53" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/casaitalia53.svg" group-title="DTT Italia",Casa Italia 53
-https://liveac915ha.streamcloud.it/channel09/playlist.m3u8
-#EXTINF:-1 tvg-chno="56" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/hgtv.svg" group-title="DTT Italia",HGTV - Home & Garden
-https://wp3-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09718/stb-dash-fhd-avc/SV09718.mpd
-#EXTINF:-1 tvg-chno="59" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/discoveryturbo.svg" group-title="DTT Italia",Discovery Turbo
-https://wp7-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09723/stb-dash-fhd-avc/SV09723.mpd
-#EXTINF:-1 tvg-chno="60" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/sportitalia.svg" group-title="DTT Italia",Sportitalia
-https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/master.m3u8
-#EXTINF:-1 tvg-chno="60.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/sisolocalcio.svg" group-title="DTT Italia",Sportitalia - SI SoloCalcio
+#EXTINF:-1 tvg-id="FoodNetwork.it@SD" tvg-chno="33" group-title="Nazionali",Food Network (1080p)
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="Giallo.it@SD" tvg-chno="38" group-title="Nazionali",Giallo (1080p)
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="SuperJTVTeramo.it@SD" tvg-chno="47" group-title="Nazionali",Super J TV (720p)
+https://54627d4fc5996.streamlock.net/SuperJtv/SuperJtv/playlist.m3u8
+#EXTINF:-1 tvg-id="SuperJTVTeramo.it@SD" tvg-chno="47" group-title="Nazionali",Super J TV Teramo (720p) [Not 24/7]
+http://uk4.streamingpulse.com:1935/SuperJtv/SuperJtv/playlist.m3u8
+#EXTINF:-1 tvg-id="SuperTV.it@SD" tvg-chno="47" group-title="Nazionali",Super TV (720p)
+http://wms.shared.streamshow.it/supertv/mp4:supertv/playlist.m3u8
+#EXTINF:-1 tvg-id="SuperTV.it@SD" tvg-chno="47" group-title="Nazionali",Super TV (720p)
+https://59d7d6f47d7fc.streamlock.net/supertv/supertv/playlist.m3u8
+#EXTINF:-1 tvg-chno="47" group-title="Nazionali",Super TV Brescia (720p)
+http://wms.shared.streamshow.it:1935/supertv/supertv/live.m3u8
+#EXTINF:-1 tvg-id="SuperTVOristano.it@SD" tvg-chno="47" group-title="Nazionali",Super TV Oristano (720p) [Not 24/7]
+http://193.70.81.40:1935/supertvoristano/supertvoristano/playlist.m3u8
+#EXTINF:-1 tvg-id="Super.it@SD" tvg-chno="47" group-title="Nazionali",Super! (720p)
+https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
+#EXTINF:-1 tvg-id="RaiNews24.it@SD" tvg-chno="48" group-title="Nazionali",Rai News 24 (720p)
+https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews1/playlist.m3u8
+#EXTINF:-1 tvg-id="RaiNews24.it@HD" tvg-chno="48" group-title="Nazionali",Rai News 24 HD (1080p)
+https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
+#EXTINF:-1 tvg-id="RaiNews24.it@HD" tvg-chno="48" group-title="Nazionali",Rai News 24 HD (540p)
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rai_news_24/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TGCom24.it@SD" tvg-chno="51" group-title="Nazionali",TGCom 24 [Geo-blocked]
+https://live2-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(kf)/index.m3u8
+#EXTINF:-1 tvg-id="TGCom24.it@SD" tvg-chno="51" group-title="Nazionali",TGCom24 (720p)
+https://d3k8wzt41aflvx.cloudfront.net/TGCOM24/Live.m3u8
+#EXTINF:-1 tvg-id="TGCom24.it@SD" tvg-chno="51" group-title="Nazionali",TGCom24 (720p)
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/tgcom24/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="DMAX.it@SD" tvg-chno="52" group-title="Nazionali",DMAX (1080p)
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="DMAX.it@HD" tvg-chno="52" group-title="Nazionali",DMAX HD (720p)
+http://102.129.186.182:81/dmax/index.m3u8
+#EXTINF:-1 tvg-id="RaiStoria.it@SD" tvg-chno="54" group-title="Nazionali",Rai Storia (1080p)
+http://team-tv.co:81/raistoria/index.m3u8
+#EXTINF:-1 tvg-id="RaiStoria.it@SD" tvg-chno="54" group-title="Nazionali",Rai Storia (1080p)
+https://d3k8wzt41aflvx.cloudfront.net/RAIStoria/Live.m3u8
+#EXTINF:-1 tvg-id="RaiStoria.it@SD" tvg-chno="54" group-title="Nazionali",Rai Storia (576p) [Geo-blocked]
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746990
+#EXTINF:-1 tvg-id="MediasetExtra.it@SD" tvg-chno="55" group-title="Nazionali",Mediaset Extra (540p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mediaset_extra/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="MediasetExtra.it@SD" tvg-chno="55" group-title="Nazionali",Mediaset Extra [Geo-blocked]
+https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(kq)/index.m3u8
+#EXTINF:-1 tvg-id="HGTV.it@SD" tvg-chno="56" group-title="Nazionali",HGTV (1080p)
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="RaiScuola.it@SD" tvg-chno="57" group-title="Nazionali",Rai Scuola (576p) [Geo-blocked]
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747011
+#EXTINF:-1 tvg-chno="58" group-title="Nazionali",Rai Sport 2
+http://originstream12.rai.it/italy/raisport2_1200/master.m3u8
+#EXTINF:-1 tvg-id="Sportitalia.it@SD" tvg-chno="60" group-title="Nazionali",Sportitalia (1080p)
+https://edge-001.streamup.eu/sportitalia/sihd_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="Sportitalia.it@SD" tvg-chno="60" group-title="Nazionali",Sportitalia (720p) [Geo-blocked]
+https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sportitaliahd.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Sportitalia24.it@SD" tvg-chno="60" group-title="Nazionali",Sportitalia 24 (720p) [Geo-blocked]
+https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:silive24.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SportitaliaMotori.it@SD" tvg-chno="60" group-title="Nazionali",Sportitalia Motori (720p) [Geo-blocked]
+https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-chno="60" group-title="Nazionali",Sportitalia Solocalcio (1080p)
 https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
-#EXTINF:-1 tvg-chno="60.2" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/primaveratv.png" group-title="DTT Italia",Sportitalia - Primavera TV
-https://distribution.sportitalialive.it/sportitalia/silive24_abr/playlist.m3u8
-#EXTINF:-1 tvg-chno="60.3" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/sslazio.svg" group-title="DTT Italia",Sportitalia - Lazio Style Channel
-https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8
-#EXTINF:-1 tvg-chno="61" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/clubtv.svg" group-title="DTT Italia",Club TV
-https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
-#EXTINF:-1 tvg-chno="62" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/donnatv.png" group-title="DTT Italia",Donna TV
-https://5f11919dca3bd.streamlock.net/donnatv/_definst_/donnatv/playlist.m3u8
-#EXTINF:-1 tvg-chno="63" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/ilsole24oretv.png" group-title="DTT Italia",Il Sole 24 Ore TV
-https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master.m3u8
-#EXTINF:-1 tvg-chno="64" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/supertennis.svg" group-title="DTT Italia",SuperTennis
-https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8
-#EXTINF:-1 tvg-chno="64.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/supertennisplus.svg" group-title="DTT Italia",SuperTennis - SuperTennis Plus - Feed 1
-https://421b2081187a40368f24e4fb496bfc26.msvdn.net/channel1/manifest.mpd
-#EXTINF:-1 tvg-chno="64.2" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/supertennisplus.svg" group-title="DTT Italia",SuperTennis - SuperTennis Plus - Feed 2
-https://421b2081187a40368f24e4fb496bfc26.msvdn.net/channel2/manifest.mpd
-#EXTINF:-1 tvg-chno="64.3" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/supertennisplus.svg" group-title="DTT Italia",SuperTennis - SuperTennis Plus - Feed 3
-https://421b2081187a40368f24e4fb496bfc26.msvdn.net/channel3/manifest.mpd
-#EXTINF:-1 tvg-chno="64.4" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/supertennisplus.svg" group-title="DTT Italia",SuperTennis - SuperTennis Plus - Feed 4
-https://421b2081187a40368f24e4fb496bfc26.msvdn.net/channel4/manifest.mpd
-#EXTINF:-1 tvg-chno="65" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/almatv.svg" group-title="DTT Italia",Alma TV
-https://5f11919dca3bd.streamlock.net/almatv/_definst_/almatv/playlist.m3u8
-#EXTINF:-1 tvg-chno="68" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/bomchannel.png" group-title="DTT Italia",BOM Channel
-https://5f22d76e220e1.streamlock.net/canale6/canale6/playlist.m3u8
-#EXTINF:-1 tvg-chno="68.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/lagrandeitalia.png" group-title="DTT Italia",BOM Channel - La Grande Italia
-https://64b16f23efbee.streamlock.net/grandeitaliatv/grandeitaliatv/playlist.m3u8
-#EXTINF:-1 tvg-chno="68.2" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/engineradio.png" group-title="DTT Italia",BOM Channel - Engine Radio
-https://tsw.streamingwebtv24.it:1936/inteccdn4/inteccdn4/playlist.m3u8
-#EXTINF:-1 tvg-chno="68.3" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/gschannel.png" group-title="DTT Italia",BOM Channel - GS Channel
-https://rst1.saiuzwebnetwork.it:2020/hls/tvgschannel/tvgschannel.m3u8
-#EXTINF:-1 tvg-chno="68.4" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/italianhorsetelevision.png" group-title="DTT Italia",BOM Channel - Italian Horse TV
-https://64b16f23efbee.streamlock.net/italianhorsetv/italianhorsetv/playlist.m3u8
-#EXTINF:-1 tvg-chno="68.5" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/salute24.png" group-title="DTT Italia",BOM Channel - Salute 24
-https://64b16f23efbee.streamlock.net/salute24/salute24/playlist.m3u8
-#EXTINF:-1 tvg-chno="68.6" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/eurotv.png" group-title="DTT Italia",BOM Channel - Euro TV
-https://5db313b643fd8.streamlock.net/eurotv/eurotv/playlist.m3u8
-#EXTINF:-1 tvg-chno="68.7" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/zerounotvnews.png" group-title="DTT Italia",BOM Channel - Zerouno TV News
-https://5f22d76e220e1.streamlock.net/01news/01news/playlist.m3u8
-#EXTINF:-1 tvg-chno="68.8" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/xcapital.png" group-title="DTT Italia",BOM Channel - XCapital
-https://64b16f23efbee.streamlock.net/xcapital/xcapital/playlist.m3u8
-#EXTINF:-1 tvg-chno="68.9" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/supersix.png" group-title="DTT Italia",BOM Channel - SuperSix
-https://5f22d76e220e1.streamlock.net/supersixnew/supersixnew/playlist.m3u8
-#EXTINF:-1 tvg-chno="68.10" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/iuniortv.png" group-title="DTT Italia",BOM Channel - Iunior TV
-https://5db313b643fd8.streamlock.net/iuniortv/iuniortv/playlist.m3u8
-#EXTINF:-1 tvg-chno="68.11" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/zerounotvmusic.png" group-title="DTT Italia",BOM Channel - Zerouno TV Music
-https://64b16f23efbee.streamlock.net/zerounotvmusic/zerounotvmusic/playlist.m3u8
-#EXTINF:-1 tvg-chno="68.12" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiocalima.png" group-title="DTT Italia",BOM Channel - Radio Calima
-https://nrvideo1.newradio.it/calimafm/calimafm/playlist.m3u8
-#EXTINF:-1 tvg-chno="69" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/deejay.svg" group-title="DTT Italia",Deejay TV
-https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
-#EXTINF:-1 tvg-chno="70" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radioitalia.svg" group-title="DTT Italia",Radio Italia TV
-https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
-#EXTINF:-1 tvg-chno="71" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/canaleitalia.png" group-title="DTT Italia",Canale Italia
-https://liveac915ha.streamcloud.it/channel11/playlist.m3u8
-#EXTINF:-1 tvg-chno="121" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/italia121.png" group-title="DTT Italia",Italia 121
-https://liveac915ha.streamcloud.it/channel01/playlist.m3u8
-#EXTINF:-1 tvg-chno="122" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/canale122.png" group-title="DTT Italia",Canale 122
-https://router.xdevel.com/video0s975363-69/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="122.2" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiocusanocampus.png" group-title="DTT Italia",Canale 122 - Radio Cusano Campus
-https://router.xdevel.com/video3s975363-2380/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="122.3" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/manàmanàsport.png" group-title="DTT Italia",Canale 122 - Manà Manà Sport
-https://router.xdevel.com/video2s975363-2370/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="122.4" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiolaziale.svg" group-title="DTT Italia",Canale 122 - Radio Laziale
-https://router.xdevel.com/video5s975363-2398/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="124" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/arteitalia124.png" group-title="DTT Italia",Arte Italia 124
-https://liveac915ha.streamcloud.it/channel02/playlist.m3u8
-#EXTINF:-1 tvg-chno="125" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/arteitalia125.png" group-title="DTT Italia",Arte Italia 125
-https://liveac915ha.streamcloud.it/channel03/playlist.m3u8
-#EXTINF:-1 tvg-chno="126" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/italia126.png" group-title="DTT Italia",Italia 126
-https://liveac915ha.streamcloud.it/channel04/playlist.m3u8
-#EXTINF:-1 tvg-chno="127" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/italia127.png" group-title="DTT Italia",Italia 127
-https://liveac915ha.streamcloud.it/channel05/playlist.m3u8
-#EXTINF:-1 tvg-chno="132" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/lineagem.png" group-title="DTT Italia",Lineagem
-https://stream10.xdevel.com/video26s975955-2650/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="133" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/artein.svg" group-title="DTT Italia",ArteIN
-https://5a1178b42cc03.streamlock.net/chiossone/chiossone/playlist.m3u8
-#EXTINF:-1 tvg-chno="134" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/italia134.png" group-title="DTT Italia",Italia 134
-https://liveac915ha.streamcloud.it/channel06/playlist.m3u8
-#EXTINF:-1 tvg-chno="135" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/italia135.png" group-title="DTT Italia",Italia 135
-https://liveac915ha.streamcloud.it/channel07/playlist.m3u8
-#EXTINF:-1 tvg-chno="136" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/italia136.png" group-title="DTT Italia",Italia 136
-https://liveac915ha.streamcloud.it/channel08/playlist.m3u8
-#EXTINF:-1 tvg-chno="138" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/telecampione.svg" group-title="DTT Italia",Telecampione
-https://64b16f23efbee.streamlock.net/telecampione/telecampione/playlist.m3u8
-#EXTINF:-1 tvg-chno="139" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/deluxe139.svg" group-title="DTT Italia",Deluxe 139
-https://59d7d6f47d7fc.streamlock.net/pierstyle/pierstyle/playlist.m3u8
-#EXTINF:-1 tvg-chno="145" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/padrepiotv.png" group-title="DTT Italia",Padre Pio TV
-https://600f07e114306.streamlock.net/PadrePioTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-chno="147" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/fascinotv147.png" group-title="DTT Italia",Fascino TV 147
-https://64b16f23efbee.streamlock.net/canale147/canale147/playlist.m3u8
-#EXTINF:-1 tvg-chno="147.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/sextv.png" group-title="DTT Italia",Fascino TV 147 - SexTV
-https://64b16f23efbee.streamlock.net/fascinoibba/fascinoibba/playlist.m3u8
-#EXTINF:-1 tvg-chno="147.2" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/xxx.png" group-title="DTT Italia",Fascino TV 147 - XXX
-https://64b16f23efbee.streamlock.net/fascinocristian/fascinocristian/playlist.m3u8
-#EXTINF:-1 tvg-chno="151" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/equtv.png" group-title="DTT Italia",EQUtv
-https://livestream-epiqa.akamaized.net/hls/live/2039453/EQUTV/master.m3u8
-#EXTINF:-1 tvg-chno="157" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/fascinotv.png" group-title="DTT Italia",Fascino TV 157
-https://64b16f23efbee.streamlock.net/canale157/canale157/playlist.m3u8
-#EXTINF:-1 tvg-chno="157.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/beatitaliano.png" group-title="DTT Italia",Fascino TV 157 - Beat Italiano
-https://64b16f23efbee.streamlock.net/isgoodforyou2/isgoodforyou2/playlist.m3u8
-#EXTINF:-1 tvg-chno="157.2" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/90isgood.png" group-title="DTT Italia",Fascino TV 157 - 90 Is Good
-https://64b16f23efbee.streamlock.net/isgoodforyou/isgoodforyou/playlist.m3u8
-#EXTINF:-1 tvg-chno="157.3" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/xxx.png" group-title="DTT Italia",Fascino TV 157 - XXX
-https://64b16f23efbee.streamlock.net/fascinocristian/fascinocristian/playlist.m3u8
-#EXTINF:-1 tvg-chno="158" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/kisskiss.svg" group-title="DTT Italia",Kiss Kiss TV
-https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/playlist.m3u8
-#EXTINF:-1 tvg-chno="163" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/odeon24.png" group-title="DTT Italia",Odeon 24
-https://5f11919dca3bd.streamlock.net/odeonjump/_definst_/odeonjump/playlist.m3u8
-#EXTINF:-1 tvg-chno="165" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/fascinotv165.png" group-title="DTT Italia",Fascino TV 165
-https://64b16f23efbee.streamlock.net/canale165/canale165/playlist.m3u8
-#EXTINF:-1 tvg-chno="165.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/sextv.png" group-title="DTT Italia",Fascino TV 165 - SexTV
-https://64b16f23efbee.streamlock.net/fascinoibba/fascinoibba/playlist.m3u8
-#EXTINF:-1 tvg-chno="165.2" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/xxx.png" group-title="DTT Italia",Fascino TV 165 - XXX
-https://64b16f23efbee.streamlock.net/fascinocristian/fascinocristian/playlist.m3u8
-#EXTINF:-1 tvg-chno="166" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/orlertv.png" group-title="DTT Italia",Orler TV
-https://w1.mediastreaming.it/orlertv/livestream/playlist.m3u8
-#EXTINF:-1 tvg-chno="168" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/canale168.png" group-title="DTT Italia",Fascino TV 168
-https://64b16f23efbee.streamlock.net/canale168/canale168/playlist.m3u8
-#EXTINF:-1 tvg-chno="169" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/canale169.png" group-title="DTT Italia",Fascino TV 169
-https://64b16f23efbee.streamlock.net/canale169/canale169/playlist.m3u8
-#EXTINF:-1 tvg-chno="170" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/primafree.png" group-title="DTT Italia",Prima Free
-https://5f22d76e220e1.streamlock.net/primafree/primafree/playlist.m3u8
-#EXTINF:-1 tvg-chno="170.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/telefoggia.png" group-title="DTT Italia",Prima Free - TeleFoggia
-https://59d7d6f47d7fc.streamlock.net/telefoggia/telefoggia/playlist.m3u8
-#EXTINF:-1 tvg-chno="170.2" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/amatv.png" group-title="DTT Italia",Prima Free - Ama TV
-https://5db313b643fd8.streamlock.net/amatv/amatv/playlist.m3u8
-#EXTINF:-1 tvg-chno="220" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/apchannel.png" group-title="DTT Italia",AP Channel
-https://64b16f23efbee.streamlock.net/apchannel/apchannel/playlist.m3u8
-#EXTINF:-1 tvg-chno="221.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/lombardiatv.png" group-title="DTT Italia",IT Channel - Lombardia TV
-https://5db313b643fd8.streamlock.net/lmbiatv/lmbiatv/playlist.m3u8
-#EXTINF:-1 tvg-chno="221.2" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/pianetasalutetv.png" group-title="DTT Italia",IT Channel - Pianeta Salute TV
-https://64b16f23efbee.streamlock.net/pianetasalutetv/pianetasalutetv/playlist.m3u8
-#EXTINF:-1 tvg-chno="221.3" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/teleambiente.png" group-title="DTT Italia",IT Channel - TeleAmbiente
-https://64b16f23efbee.streamlock.net/teleambiente3/teleambiente3/playlist.m3u8
-#EXTINF:-1 tvg-chno="221.4" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/prolocotv.png" group-title="DTT Italia",IT Channel - ProLoco TV
-https://stream10.xdevel.com/video0s978704-2978/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="221.5" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/itchannel.png" group-title="DTT Italia",IT Channel - IT Channel Cinema
-https://stream10.xdevel.com/video1s978704-2979/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="221.6" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/floridiatv.png" group-title="DTT Italia",IT Channel - Floridia TV
-https://stream1.wired-shop.com/dash/floridiatv/index.mpd
-#EXTINF:-1 tvg-chno="221.7" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/telestella.png" group-title="DTT Italia",IT Channel - Telestella
-https://5db313b643fd8.streamlock.net/telestella/telestella/playlist.m3u8
-#EXTINF:-1 tvg-chno="221.8" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/valpadanatv.png" group-title="DTT Italia",IT Channel - Valpadana TV
-https://5db313b643fd8.streamlock.net/valpadanatv/valpadanatv/playlist.m3u8
-#EXTINF:-1 tvg-chno="221.9" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/profi24tv.png" group-title="DTT Italia",IT Channel - Profi 24 TV
-https://stream10.xdevel.com/video3s978704-3075/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="221.10" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/intv.png" group-title="DTT Italia",IT Channel - INTV
-https://stream10.xdevel.com/video0s979073-3290/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="221.11" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/aquarioustv.png" group-title="DTT Italia",IT Channel - Aquarious TV
-https://stream10.xdevel.com/video4s978704-3076/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="222" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radioromanetwork.png" group-title="DTT Italia",Radio Roma Network
-https://www.dailymotion.com/cdn/live/video/x98v4v8.m3u8?sec=kmpTBsX8LlC4t_EOK2rdhHmIDrT5f-SbP023JGqRSBQBeAZMqQVFIDsvB0omzVDr
-#EXTINF:-1 tvg-chno="222.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radioromanews.png" group-title="DTT Italia",Radio Roma Network - Radio Roma News
-https://www.dailymotion.com/cdn/live/video/x96kf9k.m3u8?sec=BOXNy_WseNWq1yTOd-GS5tHIJBMzoEvy3smPGRsYUvZVQkl1GF4BFFHd_Ylekoxm
-#EXTINF:-1 tvg-chno="222.2" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radioroma.png" group-title="DTT Italia",Radio Roma Network - Radio Roma
-https://www.dailymotion.com/cdn/live/video/x96kfby.m3u8?sec=SvaQKJwW21RUFoeuBMBedxJum9EBI1MQbHyjb04ydMsxWxECmf17kcAZddPNP0Mu
-#EXTINF:-1 tvg-chno="222.4" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/canale81lazio.png" group-title="DTT Italia",Radio Roma Network - Canale 81 Lazio
-https://5f22d76e220e1.streamlock.net/canale81lazio/canale81lazio/playlist.m3u8
-#EXTINF:-1 tvg-chno="226" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/welcomein.png" group-title="DTT Italia",Welcome In
-https://fms.premio.link/welcomein/playlist.m3u8
-#EXTINF:-1 tvg-chno="227.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/momentotv.png" group-title="DTT Italia",Promo Shopping - Momento TV
-https://host1.momentotv.live:28443/hls/momentotv/playlist.m3u8
-#EXTINF:-1 tvg-chno="227.2" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/divafutura.png" group-title="DTT Italia",Promo Shopping - Divafutura
-https://host1.momentotv.live:29443/divafutura/divafutura/playlist.m3u8
-#EXTINF:-1 tvg-chno="227.3" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/sexfactortv.png" group-title="DTT Italia",Promo Shopping - Sex Factor TV
-https://host1.momentotv.live:29443/sexfactor/sexfactor/playlist.m3u8
-#EXTINF:-1 tvg-chno="227.4" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/ffmotorsport.png" group-title="DTT Italia",Promo Shopping - FF Motorsport
-https://host1.momentotv.live:28443/hls/ffmotorsport/playlist.m3u8
-#EXTINF:-1 tvg-chno="227.5" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/telecomunicare.png" group-title="DTT Italia",Promo Shopping - Telecomunicare
-https://host1.momentotv.live:28443/hls/telecomunicare/playlist.m3u8
-#EXTINF:-1 tvg-chno="227.6" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiovacri.png" group-title="DTT Italia",Promo Shopping - Radio Vacri
-https://host1.momentotv.live:28443/hls/radiovacri/playlist.m3u8
-#EXTINF:-1 tvg-chno="227.7" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mitoitalia.png" group-title="DTT Italia",Promo Shopping - Mito Italia TV
-https://host1.momentotv.live:28443/hls/mito/playlist.m3u8
-#EXTINF:-1 tvg-chno="227.8" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/tuttotv.png" group-title="DTT Italia",Promo Shopping - Tutto TV
-https://host1.momentotv.live:28443/hls/tuttotv/playlist.m3u8
-#EXTINF:-1 tvg-chno="227.9" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiopooh.png" group-title="DTT Italia",Promo Shopping - Radio Pooh
-https://pooh.fluid.stream/RadioPoohTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-chno="227.10" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/ottcast4kultrahd.png" group-title="DTT Italia",Promo Shopping - Ottcast 4K Ultra HD
-https://host1.momentotv.live:28443/hls/demo4k/playlist.m3u8
-#EXTINF:-1 tvg-chno="231" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/primafree231.png" group-title="DTT Italia",Prima Free 231
-https://5f22d76e220e1.streamlock.net/canale3/canale3/playlist.m3u8
-#EXTINF:-1 tvg-chno="231.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiobase101.png" group-title="DTT Italia",Prima Free 231 - Radio Base 101 TV
-https://5f22d76e220e1.streamlock.net/radiobase101/radiobase101/playlist.m3u8
-#EXTINF:-1 tvg-chno="231.2" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/ondanovaratv.png" group-title="DTT Italia",Prima Free 231 - Onda Novara TV
-https://585b674743bbb.streamlock.net/9006/9006/playlist.m3u8
-#EXTINF:-1 tvg-chno="232" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/matchmusic.png" group-title="DTT Italia",Match Music
-https://5a1178b42cc03.streamlock.net/MATCHMUSIC/MATCHMUSIC/playlist.m3u8
-#EXTINF:-1 tvg-chno="233" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/rtlcaliente.svg" group-title="DTT Italia",RTL 102.5 Caliente
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S8448465/zTYa1Z5Op9ue/playlist.m3u8
-#EXTINF:-1 tvg-chno="235.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/rmc2.png" group-title="DTT Italia",RMC2 - RMC2
-https://stream.rcs.revma.com/fxp289cp81uvv
-#EXTINF:-1 tvg-chno="235.2" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mc2newage.png" group-title="DTT Italia",RMC2 - MC2 New Age
-https://stream.rcs.revma.com/6rzxwqfp81uvv
-#EXTINF:-1 tvg-chno="235.3" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mc2nudisco.png" group-title="DTT Italia",RMC2 - MC2 Nu Disco
-https://stream.rcs.revma.com/hq40uaep81uvv
-#EXTINF:-1 tvg-chno="235.4" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mc2revisited.png" group-title="DTT Italia",RMC2 - MC2 Revisited
-https://stream.rcs.revma.com/00whrwep81uvv
-#EXTINF:-1 tvg-chno="235.5" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mc2smoothjazz.png" group-title="DTT Italia",RMC2 - MC2 Smooth Jazz
-https://stream.rcs.revma.com/4t617kep81uvv
-#EXTINF:-1 tvg-chno="235.6" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mc2buddhabarcollection.png" group-title="DTT Italia",RMC2 - MC2 Buddha Bar Collection
-https://stream.rcs.revma.com/h2cwfffp81uvv
-#EXTINF:-1 tvg-chno="235.7" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mc2cafèdelmarcollection.png" group-title="DTT Italia",RMC2 - MC2 Cafè Del Mar Collection
-https://stream.rcs.revma.com/bn68enmp81uvv
-#EXTINF:-1 tvg-chno="235.8" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mc2gipsylounge.png" group-title="DTT Italia",RMC2 - MC2 Gipsy Lounge
-https://stream.rcs.revma.com/edg86zmp81uvv
-#EXTINF:-1 tvg-chno="235.9" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mc2rnb.png" group-title="DTT Italia",RMC2 - MC2 R&B
-https://stream.rcs.revma.com/c8r7wnnp81uvv
-#EXTINF:-1 tvg-chno="235.10" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mc2tangolounge.png" group-title="DTT Italia",RMC2 - MC2 Tango Lounge
-https://stream.rcs.revma.com/s6r798qgcg3vv
-#EXTINF:-1 tvg-chno="235.11" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mc2unforgettable.png" group-title="DTT Italia",RMC2 - MC2 Unforgettable
-https://stream.rcs.revma.com/nt1qhvnp81uvv
-#EXTINF:-1 tvg-chno="235.12" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mc2madeinitaly.png" group-title="DTT Italia",RMC2 - MC2 Made in Italy
-https://stream.rcs.revma.com/ht5cpfpp81uvv
-#EXTINF:-1 tvg-chno="235.13" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mc2discoinferno.png" group-title="DTT Italia",RMC2 - MC2 Disco Inferno
-https://stream.rcs.revma.com/7akzxppp81uvv
-#EXTINF:-1 tvg-chno="235.14" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mc2tiffany.png" group-title="DTT Italia",RMC2 - MC2 Tiffany
-https://stream.rcs.revma.com/ksvn8tpp81uvv
-#EXTINF:-1 tvg-chno="235.15" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mc2planetrock.png" group-title="DTT Italia",RMC2 - MC2 Planet Rock
-https://stream.rcs.revma.com/w66qp4pp81uvv
-#EXTINF:-1 tvg-chno="235.16" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mc2montenapoleone.png" group-title="DTT Italia",RMC2 - MC2 Montenapoleone
-https://stream.rcs.revma.com/x3n887pp81uvv
-#EXTINF:-1 tvg-chno="235.17" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mc2music.png" group-title="DTT Italia",RMC2 - MC2 Music
-https://stream.rcs.revma.com/tgcfvx8x47uvv
-#EXTINF:-1 tvg-chno="235.18" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mc2radiogaga.png" group-title="DTT Italia",RMC2 - MC2 Radio Ga-Ga
-https://stream.rcs.revma.com/r84kr6dyt2uvv
-#EXTINF:-1 tvg-chno="235.19" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mc2stereo90.png" group-title="DTT Italia",RMC2 - MC2 Stereo 90
-https://stream.rcs.revma.com/bbfghcqh242vv
-#EXTINF:-1 tvg-chno="235.20" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mc2txt.png" group-title="DTT Italia",RMC2 - MC2 TXT
-https://stream.rcs.revma.com/867pnhne54uvv
-#EXTINF:-1 tvg-chno="235.21" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/matchmusic.png" group-title="DTT Italia",RMC2 - Match Music
-https://5a1178b42cc03.streamlock.net/MATCHMUSIC/MATCHMUSIC/playlist.m3u8
-#EXTINF:-1 tvg-chno="235.22" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiosanremo.png" group-title="DTT Italia",RMC2 - Radio Sanremo
-https://nr12.newradio.it:8838/stream
-#EXTINF:-1 tvg-chno="235.23" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radioveneziadab.png" group-title="DTT Italia",RMC2 - Radio Venezia
-https://nr12.newradio.it:8836/stream
-#EXTINF:-1 tvg-chno="235.24" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/france24.svg" group-title="DTT Italia",RMC2 - France 24
-https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
-#EXTINF:-1 tvg-chno="235.25" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/livenowfromfox.svg" group-title="DTT Italia",RMC2 - LiveNOW from FOX
-https://aka-live1050.delivery.roku.com/eaf7d889-16e0-4c14-a299-a2932df9f467/t2-origin/out/v1/live.m3u8
-#EXTINF:-1 tvg-chno="235.26" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/skynews.svg" group-title="DTT Italia",RMC2 - Sky News
-https://linear417-gb-hls1-prd-ak.cdn.skycdp.com/100e/Content/HLS_001_1080_30/Live/channel(skynews)/index_1080-30.m3u8
-#EXTINF:-1 tvg-chno="236" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/man-ga.png" group-title="DTT Italia",Man-ga
-https://c65b9e710bde44819015af98e72cd7ab.msvdn.net/live/S93572876/aILSQPYFY3pF/manifest.m3u8
-#EXTINF:-1 tvg-chno="240" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/genius240.png" group-title="DTT Italia",Genius 240
-https://webstream.multistream.it/memfs/343081ea-7e12-4e1e-82f7-b9add9d786b3.m3u8
-#EXTINF:-1 tvg-chno="241" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/france24.svg" group-title="DTT Italia",France 24
-https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8
-#EXTINF:-1 tvg-chno="242" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/sicilia242.png" group-title="DTT Italia",Sicilia 242
-https://5f22d76e220e1.streamlock.net/sicilia24/sicilia24/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/oltreipassi.png" group-title="DTT Italia",Babel - Oltre i Passi
-https://stream10.xdevel.com/video15s975955-2171/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.2" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/atvabc.png" group-title="DTT Italia",Babel - ATV ABC Television
-https://stream10.xdevel.com/video21s975955-2185/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.3" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/telemontecarlo.png" group-title="DTT Italia",Babel - TeleMonteCarlo
-https://stream10.xdevel.com/video17s975955-2173/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.4" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/longevitv.png" group-title="DTT Italia",Babel - LongevìTV
-https://stream10.xdevel.com/video16s975955-2172/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.5" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/fighterslife.png" group-title="DTT Italia",Babel - Fighters Life TV
-https://live.fighterslife.tv/hls/test.m3u8
-#EXTINF:-1 tvg-chno="244.6" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/promovideotv.png" group-title="DTT Italia",Babel - PromovideoTV
-https://stream10.xdevel.com/video29s975955-2653/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.7" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/gotvchannel.png" group-title="DTT Italia",Babel - GO-TV Channel
-https://64b16f23efbee.streamlock.net/gooo/gooo/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.8" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/arteecultura.png" group-title="DTT Italia",Babel - Arte e Cultura
-https://stream10.xdevel.com/video19s975955-2175/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.9" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/2network.png" group-title="DTT Italia",Babel - Promo 2Network
-https://stream4.xdevel.com/video0s975955-782/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.10" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mediasertv.png" group-title="DTT Italia",Babel - Mediaser TV
-https://stream10.xdevel.com/video20s975955-2184/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.11" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/azzurratvitalia.svg" group-title="DTT Italia",Babel - Azzurra TV Italia
-https://stream4.xdevel.com/video5s975955-1727/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.12" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/quiradiolondra.png" group-title="DTT Italia",Babel - Qui Radio Londra TV
-https://load-balancer.azotosolutions.com/cdnedge6/smil:live6.smil/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.13" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/2network.png" group-title="DTT Italia",Babel - Promo 2network 2
-https://stream10.xdevel.com/video29s975955-2653/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.16" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/campaniatv.png" group-title="DTT Italia",Babel - Campania TV
-https://rst2.saiuzwebnetwork.it:8081/telemiracoli/index.m3u8
-#EXTINF:-1 tvg-chno="244.17" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/hashtagtv.png" group-title="DTT Italia",Babel - Hashtag TV
-https://load-balancer.azotosolutions.com/cdnedge35/hashtagtv2.stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.18" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/starlinetv.png" group-title="DTT Italia",Babel - Starline TV
-https://load-balancer.azotosolutions.com/cdnedge35/starlinetv3/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.19" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiopiemontetorinotv.png" group-title="DTT Italia",Babel - Radio Piemonte Torino TV
-https://load-balancer.azotosolutions.com/cdnedge35/radiopiemontetorino4.stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.20" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiocasertatv.png" group-title="DTT Italia",Babel - Radio Caserta TV
-https://load-balancer.azotosolutions.com/cdnedge35/casertatv5/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.21" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/tvaitalia.png" group-title="DTT Italia",Babel - TVA Italia
-https://load-balancer.azotosolutions.com/cdnedge35/tvitalia6/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.22" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/telercolano.png" group-title="DTT Italia",Babel - TeleRadio Ercolano
-https://rst2.saiuzwebnetwork.it:8081/teleradioercolano/index.m3u8
-#EXTINF:-1 tvg-chno="244.23" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/yaratv.png" group-title="DTT Italia",Babel - Yara TV
-https://rst1.saiuzwebnetwork.it:8081/yaratv/index.m3u8
-#EXTINF:-1 tvg-chno="244.24" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/rete+italia.png" group-title="DTT Italia",Babel - Rete+Italia
-https://load-balancer.azotosolutions.com/cdnedge35/reteitalia9/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.25" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/partenopetv.png" group-title="DTT Italia",Babel - Partenope TV
-https://diretta.arcapuglia.it:8080/live/partenope/index.m3u8
-#EXTINF:-1 tvg-chno="244.26" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radionpompei.png" group-title="DTT Italia",Babel - Radio Nuova Pompei
-https://load-balancer.azotosolutions.com/cdnedge35/pompei11/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.27" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiostudiotvpotenza.png" group-title="DTT Italia",Babel - Radio Studio TV Potenza
-https://load-balancer.azotosolutions.com/cdnedge35/potenza12/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.29" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/vintagetv.png" group-title="DTT Italia",Babel - Vintage TV
-https://stream10.xdevel.com/video18s975955-2174/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.30" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/canalecultura.png" group-title="DTT Italia",Babel - Canale Cultura
-https://stream10.xdevel.com/video13s975955-1910/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.31" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/easynewstelevision.png" group-title="DTT Italia",Babel - Easy News Television
-https://stream10.xdevel.com/video12s975955-1909/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.32" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiopiterpantv.png" group-title="DTT Italia",Babel - Radio Piterpan TV
-https://str03.fluid.stream/RadioPiterpanTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.33" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiobelllaemonellatv.png" group-title="DTT Italia",Babel - Radio Bellla e Monella TV
-https://str03.fluid.stream/RadioBelllaemonellaTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.34" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiobirikinatv.png" group-title="DTT Italia",Babel - Radio Birikina TV
-https://str02.fluid.stream/RadioBirikinaTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-chno="244.35" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiosorrrisotv.png" group-title="DTT Italia",Babel - Radio SorRriso TV
-https://str02.fluid.stream/RadioSorrrisoTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-chno="245" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/paroledivita.svg" group-title="DTT Italia",Parole di Vita
-https://stream.paroledivita.org/paroledivita.m3u8
-#EXTINF:-1 tvg-chno="247" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/bejoykids.png" group-title="DTT Italia",BeJoy.Kids
-https://stream.paroledivita.org/bejoy.m3u8
-#EXTINF:-1 tvg-chno="248" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/248tv.png" group-title="DTT Italia",248TV
-https://5f22d76e220e1.streamlock.net/canale2/canale2/playlist.m3u8
-#EXTINF:-1 tvg-chno="249" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/enjoytvitalia.png" group-title="DTT Italia",Enjoy TV Italia
-https://64b16f23efbee.streamlock.net/grandeitaliatv/grandeitaliatv/playlist.m3u8
-#EXTINF:-1 tvg-chno="251.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/rtr99tv.png" group-title="DTT Italia",Momento TV - RTR 99 TV
-https://str38.fluid.stream/RTR99TV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-chno="251.2" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiopooh.png" group-title="DTT Italia",Momento TV - Radio Pooh
-https://pooh.fluid.stream/RadioPoohTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-chno="251.3" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/ffmotorsport.png" group-title="DTT Italia",Momento TV - FF Motorsport
-https://host1.momentotv.live:28443/hls/ffmotorsport/playlist.m3u8
-#EXTINF:-1 tvg-chno="251.4" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/momentotv.png" group-title="DTT Italia",Momento TV - Momento TV
-https://host1.momentotv.live:28443/hls/momentotv/playlist.m3u8
-#EXTINF:-1 tvg-chno="251.5" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/telecomunicare.png" group-title="DTT Italia",Momento TV - Telecomunicare
-https://host1.momentotv.live:28443/hls/telecomunicare/playlist.m3u8
-#EXTINF:-1 tvg-chno="251.6" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiovacri.png" group-title="DTT Italia",Momento TV - Radio Vacri
-https://host1.momentotv.live:28443/hls/radiovacri/playlist.m3u8
-#EXTINF:-1 tvg-chno="251.7" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mitoitalia.png" group-title="DTT Italia",Momento TV - Mito Italia TV
-https://host1.momentotv.live:28443/hls/mito/playlist.m3u8
-#EXTINF:-1 tvg-chno="251.8" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/paradisotv.png" group-title="DTT Italia",Momento TV - Paradiso TV
-https://host1.momentotv.live:28443/hls/paradisotv/playlist.m3u8
-#EXTINF:-1 tvg-chno="251.9" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mediterraneatv.png" group-title="DTT Italia",Momento TV - Mediterranea TV
-https://stream10.xdevel.com/video1s975675-1403/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="251.10" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/studiomediaefilms.png" group-title="DTT Italia",Momento TV - Studio Media & Films
-https://host1.momentotv.live:28443/hls/studiomf/playlist.m3u8
-#EXTINF:-1 tvg-chno="251.11" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/globetv.png" group-title="DTT Italia",Momento TV - Globe TV
-https://host1.momentotv.live:28443/hls/globetv/playlist.m3u8
-#EXTINF:-1 tvg-chno="251.12" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/puntomedia.png" group-title="DTT Italia",Momento TV - Punto Media
-https://host1.momentotv.live:29443/puntomedia/puntomedia/index.m3u8
-#EXTINF:-1 tvg-chno="253" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radioradio.png" group-title="DTT Italia",Radio Radio TV
-https://200912.global.ssl.fastly.net/646b335e2291a2022444bb7c/live_abeef7b0903711eeb7c62796fbf7de76/index.m3u8
-#EXTINF:-1 tvg-chno="254.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiojukeboxcalabria.png" group-title="DTT Italia",ADN Play - Radio JukeBox TV
-https://64b16f23efbee.streamlock.net/radiojukeboxtv/radiojukeboxtv/playlist.m3u8
-#EXTINF:-1 tvg-chno="254.2" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/adn24.png" group-title="DTT Italia",ADN Play - ADN24
-https://64b16f23efbee.streamlock.net/adn24tv/adn24tv/playlist.m3u8
-#EXTINF:-1 tvg-chno="254.3" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/telespaziotv.png" group-title="DTT Italia",ADN Play - Telespazio TV
-https://5f22d76e220e1.streamlock.net/Telespaziotv/Telespaziotv/playlist.m3u8
-#EXTINF:-1 tvg-chno="254.4" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/teleregionetoscana.png" group-title="DTT Italia",ADN Play - Teleregione Toscana
-https://srvx1.selftv.video/teleregionetoscana/live/playlist.m3u8
-#EXTINF:-1 tvg-chno="254.5" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/calabriatv.png" group-title="DTT Italia",ADN Play - Calabria TV
-https://64b16f23efbee.streamlock.net/calabriatv/calabriatv/playlist.m3u8
-#EXTINF:-1 tvg-chno="254.6" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/motoritvadn.png" group-title="DTT Italia",ADN Play - Motori TV
-https://64b16f23efbee.streamlock.net/motoritv/motoritv/playlist.m3u8
-#EXTINF:-1 tvg-chno="254.7" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/teleone.png" group-title="DTT Italia",ADN Play - Tele One
-https://648026e87a75e.streamlock.net/teleone/teleone/playlist.m3u8
-#EXTINF:-1 tvg-chno="254.8" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/giornaleradio.png" group-title="DTT Italia",ADN Play - Giornale Radio
-https://gr.fluid.stream/GR_tv/livestream/playlist.m3u8
-#EXTINF:-1 tvg-chno="254.9" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/gamingchannel.png" group-title="DTT Italia",ADN Play - Gaming Channel
-https://64b16f23efbee.streamlock.net/hit24tv/hit24tv/playlist.m3u8
-#EXTINF:-1 tvg-chno="254.10" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/turismotv.png" group-title="DTT Italia",ADN Play - Turismo TV
-https://64b16f23efbee.streamlock.net/turismotv/turismotv/playlist.m3u8
-#EXTINF:-1 tvg-chno="254.11" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/lagrandeitalia.png" group-title="DTT Italia",ADN Play - La Grande Italia
-https://64b16f23efbee.streamlock.net/grandeitaliatv/grandeitaliatv/playlist.m3u8
-#EXTINF:-1 tvg-chno="254.12" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/businesschannel.png" group-title="DTT Italia",ADN Play - Business Channel
-https://64b16f23efbee.streamlock.net/businesschannel/businesschannel/playlist.m3u8
-#EXTINF:-1 tvg-chno="254.13" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radioricordi.png" group-title="DTT Italia",ADN Play - Radio Ricordi TV
-https://5f22d76e220e1.streamlock.net/radioricorditv/radioricorditv/playlist.m3u8
-#EXTINF:-1 tvg-chno="254.14" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/gustotv.png" group-title="DTT Italia",ADN Play - Gusto TV
-https://64b16f23efbee.streamlock.net/gustotv/gustotv/playlist.m3u8
-#EXTINF:-1 tvg-chno="254.15" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/zerounotvmusic.png" group-title="DTT Italia",ADN Play - Zerouno TV Music
-https://64b16f23efbee.streamlock.net/zerounotvmusic/zerounotvmusic/playlist.m3u8
-#EXTINF:-1 tvg-chno="254.16" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiojukeboxcalabria.png" group-title="DTT Italia",ADN Play - Radio JukeBox
-https://stream4.xdevel.com/audio0s975889-474/stream/icecast.audio
-#EXTINF:-1 tvg-chno="254.17" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/italianews24.png" group-title="DTT Italia",ADN Play - Italia News 24
-https://stream6.xdevel.com/audio6s975889-649/stream/icecast.audio
-#EXTINF:-1 tvg-chno="254.18" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radionews.png" group-title="DTT Italia",ADN Play - Radio News
-https://stream5.xdevel.com/audio5s975889-479/stream/icecast.audio
-#EXTINF:-1 tvg-chno="254.19" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radioricordi.png" group-title="DTT Italia",ADN Play - Radio Ricordi
-https://stream1.xdevel.com/audio2s975889-476/stream/icecast.audio
-#EXTINF:-1 tvg-chno="254.20" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiopodcast.png" group-title="DTT Italia",ADN Play - Radio Podcast
-https://gr.fluidstream.eu/gr6.mp3
-#EXTINF:-1 tvg-chno="254.21" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radioitalianetwork.png" group-title="DTT Italia",ADN Play - Radio Italia Network
-https://gr.fluidstream.eu/gr7.mp3
-#EXTINF:-1 tvg-chno="254.22" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radionclassic.png" group-title="DTT Italia",ADN Play - Radio N Classic
-https://ns3159873.ip-51-91-131.eu:2000/stream/radionclassic
-#EXTINF:-1 tvg-chno="254.23" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/giornaleradio.png" group-title="DTT Italia",ADN Play - Giornale Radio
-https://gr.fluidstream.eu/gr1.mp3
-#EXTINF:-1 tvg-chno="254.24" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radioitalianissima.png" group-title="DTT Italia",ADN Play - Radio Italianissima
-https://stream5.xdevel.com/audio3s975889-477/stream/icecast.audio
-#EXTINF:-1 tvg-chno="254.25" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radioennelamezia.png" group-title="DTT Italia",ADN Play - Radio Emme Lamezia
-https://stream5.xdevel.com/audio4s975889-478/stream/icecast.audio
-#EXTINF:-1 tvg-chno="254.26" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiosimpatia.png" group-title="DTT Italia",ADN Play - Radio Simpatia
-https://ns3159873.ip-51-91-131.eu:2000/stream/radiosimpatia
-#EXTINF:-1 tvg-chno="254.27" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/playradio.png" group-title="DTT Italia",ADN Play - Play Radio
-https://ns3159873.ip-51-91-131.eu:2000/stream/playradio
-#EXTINF:-1 tvg-chno="254.28" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/hit24.png" group-title="DTT Italia",ADN Play - Hit 24
-https://stream4.xdevel.com/audio1s975889-475/stream/icecast.audio
-#EXTINF:-1 tvg-chno="255" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mariavision.png" group-title="DTT Italia",Maria Vision
-https://1601580044.rsc.cdn77.org/live/_jcn_/amls:CHANNEL_2/playlist.m3u8
-#EXTINF:-1 tvg-chno="256" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/onairitalia.svg" group-title="DTT Italia",OnAir Italia
-https://5f22d76e220e1.streamlock.net/nauticachannel/nauticachannel/playlist.m3u8
-#EXTINF:-1 tvg-chno="257" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/gamberorosso.svg" group-title="DTT Italia",Gambero Rosso
-https://www.dailymotion.com/cdn/live/video/x9us6y4.m3u8?sec=znapDBnGZ4vUPyUrfKmXYA
-#EXTINF:-1 tvg-chno="258" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiofreccia.svg" group-title="DTT Italia",Radiofreccia
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist.m3u8
-#EXTINF:-1 tvg-chno="259" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/bike.png" group-title="DTT Italia",Bike Channel
-https://018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/playlist.m3u8
-#EXTINF:-1 tvg-chno="260" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/urania.svg" group-title="DTT Italia",Urania
-https://69d6d7eab63943c4810c4098feaa0d9c.msvdn.net/live/S76542633/a8BwWIUxagF6/playlist.m3u8
-#EXTINF:-1 tvg-chno="261" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/drpalmastv.svg" group-title="DTT Italia",Dr. Palmas TV
-https://streamer2.premio.link/dr_palmastv/index.m3u8
-#EXTINF:-1 tvg-chno="265" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/rdssocialtv.svg" group-title="DTT Italia",RDS Social TV
-https://stream.rdstv.radio/index.m3u8
-#EXTINF:-1 tvg-chno="266" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiozeta.svg" group-title="DTT Italia",Radio Zeta
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist.m3u8
-#EXTINF:-1 tvg-chno="267" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/arteoratv.png" group-title="DTT Italia",ArteOraTV
-https://stream10.xdevel.com/video0s978273-2568/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="268.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/quadrifogliotv.png" group-title="DTT Italia",Canale 268 - Quadrifoglio TV
-https://5dcab9aed5331.streamlock.net/livevideo/livestream/playlist.m3u8
-#EXTINF:-1 tvg-chno="268.2" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/italiafelixtv.png" group-title="DTT Italia",Canale 268 - Italia Felix TV
-https://host1.momentotv.live:28443/hls/italiafelix/playlist.m3u8
-#EXTINF:-1 tvg-chno="268.3" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/ffmotorsport.png" group-title="DTT Italia",Canale 268 - FF Motorsport
-https://host1.momentotv.live:28443/hls/ffmotorsport/playlist.m3u8
-#EXTINF:-1 tvg-chno="268.4" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/momentotv.png" group-title="DTT Italia",Canale 268 - Momento TV
-https://host1.momentotv.live:28443/hls/momentotv/playlist.m3u8
-#EXTINF:-1 tvg-chno="268.5" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/telecomunicare.png" group-title="DTT Italia",Canale 268 - Telecomunicare
-https://host1.momentotv.live:28443/hls/telecomunicare/playlist.m3u8
-#EXTINF:-1 tvg-chno="268.6" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiopooh.png" group-title="DTT Italia",Canale 268 - Radio Pooh
-https://pooh.fluid.stream/RadioPoohTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-chno="268.7" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/quartocanale.png" group-title="DTT Italia",Canale 268 - Quartocanale
-https://live.mariatvcdn.com/dialogos/171e41deedf405f10c7dd6311387fb43.sdp/playlist.m3u8
-#EXTINF:-1 tvg-chno="268.8" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/telelaser.png" group-title="DTT Italia",Canale 268 - Telelaser
-https://585b674743bbb.streamlock.net/9022/9022/playlist.m3u8
-#EXTINF:-1 tvg-chno="268.9" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/telepegaso.png" group-title="DTT Italia",Canale 268 - TelePegaso
-https://stream10.xdevel.com/video0s977504-2067/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="268.10" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/globustelevision.png" group-title="DTT Italia",Canale 268 - Globus Television
-https://5f22d76e220e1.streamlock.net/globustelevision/globustelevision/playlist.m3u8
-#EXTINF:-1 tvg-chno="268.11" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/entieistituzionitv.png" group-title="DTT Italia",Canale 268 - Enti e Istituzioni TV
-https://rst.saiuzwebnetwork.it:8081/istituzioni/index.m3u8
-#EXTINF:-1 tvg-chno="268.12" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/napoletaninelmondo.png" group-title="DTT Italia",Canale 268 - Napoletani nel Mondo
-https://host2.hbbtv.me:28443/hls/napoletaninelmondo/playlist.m3u8
-#EXTINF:-1 tvg-chno="268.13" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/telefutura.png" group-title="DTT Italia",Canale 268 - Tele Futura
-https://rst2.saiuzwebnetwork.it:8081/telefutura/index.m3u8
-#EXTINF:-1 tvg-chno="268.14" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiolaser.png" group-title="DTT Italia",Canale 268 - Radio Laser TV
-https://57068da1deb21.streamlock.net/radiolaser/radiolaser/playlist.m3u8
-#EXTINF:-1 tvg-chno="268.15" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/televideoagrigento.png" group-title="DTT Italia",Canale 268 - TeleVideo Agrigento
-https://media2021.rtvweb.com/tva/live/playlist.m3u8
-#EXTINF:-1 tvg-chno="268.16" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/antenna3.png" group-title="DTT Italia",Canale 268 - Antenna 3
-https://media2021.rtvweb.com/antenna3massa/a3/playlist.m3u8
-#EXTINF:-1 tvg-chno="268.17" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/valoreimpresatv.png" group-title="DTT Italia",Canale 268 - Valore Impresa TV
-https://host2.hbbtv.me:28443/hls/vimpresa/playlist.m3u8
-#EXTINF:-1 tvg-chno="268.18" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/pianetaimprese.png" group-title="DTT Italia",Canale 268 - Pianeta Imprese TV
-https://host2.hbbtv.me:28443/hls/pimprese/index.m3u8
-#EXTINF:-1 tvg-chno="268.20" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/mitoitalia.png" group-title="DTT Italia",Canale 268 - Mito Italia TV
-https://host1.momentotv.live:28443/hls/mito/playlist.m3u8
-#EXTINF:-1 tvg-chno="268.21" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/contrastotv.png" group-title="DTT Italia",Canale 268 - Contrasto TV
-https://host2.hbbtv.me:28443/hls/contrastotv/index.m3u8
-#EXTINF:-1 tvg-chno="268.22" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/caprievents.png" group-title="DTT Italia",Canale 268 - Capri.Events
-https://host2.hbbtv.me:28443/hls/caprievents/index.m3u8
-#EXTINF:-1 tvg-chno="268.23" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/itacatv.png" group-title="DTT Italia",Canale 268 - Itaca TV
-https://host2.hbbtv.me:28443/hls/itacatv/index.m3u8
-#EXTINF:-1 tvg-chno="268.24" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/promovideotv.png" group-title="DTT Italia",Canale 268 - PromovideoTV
-https://stream10.xdevel.com/video29s975955-2653/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="268.25" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/labtv.png" group-title="DTT Italia",Canale 268 - LabTV
-https://customer-yzibk50951uq418a.cloudflarestream.com/a58893dee4b9922a75e41b4ec4243f84/manifest/video.m3u8
-#EXTINF:-1 tvg-chno="268.26" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/napoliinternational.png" group-title="DTT Italia",Canale 268 - Napoli International
-https://stream10.xdevel.com/video0s978817-3107/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="268.27" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/teletricolore.png" group-title="DTT Italia",Canale 268 - TeleTricolore
-https://59d7d6f47d7fc.streamlock.net/rs2/rs2/playlist.m3u8
-#EXTINF:-1 tvg-chno="268.28" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/petmaniatv.png" group-title="DTT Italia",Canale 268 - Pet Mania TV
-https://host1.momentotv.live:29443/petmania/petmania/index.m3u8
-#EXTINF:-1 tvg-chno="268.29" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiovacri.png" group-title="DTT Italia",Canale 268 - Radio Vacri
-https://host1.momentotv.live:28443/hls/radiovacri/playlist.m3u8
-#EXTINF:-1 tvg-chno="268.30" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/animechannel.png" group-title="DTT Italia",Canale 268 - Anime Channel
-https://host2.hbbtv.me:28443/hls/animechannel/playlist.m3u8
-#EXTINF:-1 tvg-chno="268.31" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/tuttotv.png" group-title="DTT Italia",Canale 268 - Tutto TV
-https://host1.momentotv.live:28443/hls/tuttotv/playlist.m3u8
-#EXTINF:-1 tvg-chno="268.32" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/ottcast4kultrahd.png" group-title="DTT Italia",Canale 268 - Ottcast 4K Ultra HD
-https://host1.momentotv.live:28443/hls/demo4k/playlist.m3u8
-#EXTINF:-1 tvg-chno="270" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/2settantatv.png" group-title="DTT Italia",2Settanta TV
-http://185.91.68.35:1935/live/cdn5/playlist.m3u8
-#EXTINF:-1 tvg-chno="401" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/sct.png" group-title="DTT Italia",Satisfaction TV
-https://stream10.xdevel.com/video22s975955-2186/stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="403" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/nexumchannel.png" group-title="DTT Italia",Nexum Channel
-https://64b16f23efbee.streamlock.net/nexumchannel/nexumchannel/playlist.m3u8
-#EXTINF:-1 tvg-chno="403.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/nexumchannel.png" group-title="DTT Italia",Nexum Channel - Cartello lineare
-http://185.91.68.35:1935/live/cdn4/playlist.m3u8
-#EXTINF:-1 tvg-chno="410" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/malpensa24.png" group-title="DTT Italia",Malpensa24 TV
-https://streamer3.premio.link/malpensa-tv/index.m3u8
-#EXTINF:-1 tvg-chno="441" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/italianfishingtv.png" group-title="DTT Italia",Italian Fishing TV
-https://fms.premio.link/fishingtv/index.m3u8
-#EXTINF:-1 tvg-chno="455" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/nokeptv.png" group-title="DTT Italia",NoKepTV
-https://streamer2.premio.link/nokep_hd/index.m3u8
-#EXTINF:-1 tvg-chno="713" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiocapital.svg" group-title="DTT Italia",Radio Capital
-https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiocapital/radiocapital/master_ma2.m3u8
-#EXTINF:-1 tvg-chno="713.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiocapital.svg" group-title="DTT Italia",Radio Capital - Radio Capital TV
-https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8
-#EXTINF:-1 tvg-chno="714" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/deejay.svg" group-title="DTT Italia",Radio Deejay
-https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay/radiodeejay/master_ma.m3u8
-#EXTINF:-1 tvg-chno="715" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/m2o.svg" group-title="DTT Italia",Radio m2o
-https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2o/radiom2o/master_ma.m3u8
-#EXTINF:-1 tvg-chno="715.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/m2otv.png" group-title="DTT Italia",Radio m2o - m2o TV
-https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8
-#EXTINF:-1 tvg-chno="715.2" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/m2odeejaytime.png" group-title="DTT Italia",Radio m2o - Deejay Time
-https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/deejaytime/playlist.m3u8
-#EXTINF:-1 tvg-chno="715.3" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/m2oonetwoonetwo.png" group-title="DTT Italia",Radio m2o - onetwo onetwo
-https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/deejayonetwoonetwo/playlist.m3u8
-#EXTINF:-1 tvg-chno="715.4" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/dancem2o.png" group-title="DTT Italia",Radio m2o - dance m2o
-https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2odance/radiom2odance/master_ma.m3u8
-#EXTINF:-1 tvg-chno="724" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/rds.svg" group-title="DTT Italia",RDS
-https://stream.rds.radio/audio/rds.stream_aac/playlist.m3u8
-#EXTINF:-1 tvg-chno="728" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/inblu2000.svg" group-title="DTT Italia",InBlu2000
-https://hls.live2.meride.tv/hls/live/2028947/inblu2000/playlist.m3u8
-#EXTINF:-1 tvg-chno="733" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiovaticana.svg" group-title="DTT Italia",Radio Vaticana Italia
-https://radio.vaticannews.va/stream-it
-#EXTINF:-1 tvg-chno="736" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/rtl.svg" group-title="DTT Italia",RTL 102.5
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/WjpMtPyNjHwj/playlist_audio.m3u8
-#EXTINF:-1 tvg-chno="737" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiozeta.svg" group-title="DTT Italia",Radio Zeta
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/clhI2IJWRnn7/playlist_audio.m3u8
-#EXTINF:-1 tvg-chno="738" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiofreccia.svg" group-title="DTT Italia",Radiofreccia
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/D6MENOraq6Qy/playlist_audio.m3u8
-#EXTINF:-1 tvg-chno="739" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/rtltraffic.svg" group-title="DTT Italia",RTL 102.5 Traffic
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/playlist.m3u8
-#EXTINF:-1 tvg-chno="740" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/rtlbest.svg" group-title="DTT Italia",RTL 102.5 Best
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S76960628/OEPHRUIctA0M/playlist.m3u8
-#EXTINF:-1 tvg-chno="741" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/rtlnapulè.svg" group-title="DTT Italia",RTL 102.5 Napulè
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S27134503/0f9AhuwKlhnZ/playlist.m3u8
-#EXTINF:-1 tvg-chno="742" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/rtldisco.svg" group-title="DTT Italia",RTL 102.5 Disco
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S51100361/0Fb4R3k82b5Z/playlist.m3u8
-#EXTINF:-1 tvg-chno="743" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/rtlcaliente.svg" group-title="DTT Italia",RTL 102.5 Caliente
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S8448465/zTYa1Z5Op9ue/playlist.m3u8
-#EXTINF:-1 tvg-chno="744" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/rtlbrosis.svg" group-title="DTT Italia",RTL 102.5 Bro&Sis
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S75007890/MUGHuxc9dQ3b/playlist.m3u8
-#EXTINF:-1 tvg-chno="770" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radioitalia.svg" group-title="DTT Italia",Radio Italia
-https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/master.m3u8
-#EXTINF:-1 tvg-chno="789" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiomaria.png" group-title="DTT Italia",Radio Maria
-https://dreamsiteradiocp6.com/proxy/rmusait?mp=/stream
-#EXTINF:-1 tvg-chno="825" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiomargheritapiù.png" group-title="DTT Italia",Radio Margherita Più
-https://648026e87a75e.streamlock.net/radiomargherita/radiomargherita/playlist.m3u8
-#EXTINF:-1 tvg-chno="825.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiomargherita.png" group-title="DTT Italia",Radio Margherita Più - Radio Margherita
-https://streaming.radiomargherita.com/stream/radiomargherita
-#EXTINF:-1 tvg-chno="825.2" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radioarcobaleno.png" group-title="DTT Italia",Radio Margherita Più - Radio Arcobaleno
-https://streaming.radiomargherita.com/stream/radioarcobaleno
-#EXTINF:-1 tvg-chno="825.3" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/canzoninapoletane.png" group-title="DTT Italia",Radio Margherita Più - Canzoni Napoletane
-https://streaming.radiomargherita.com:8006/stream
-#EXTINF:-1 tvg-chno="825.4" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiomargheritagiovane.png" group-title="DTT Italia",Radio Margherita Più - Radio Margherita Giovane
-https://streaming.radiomargherita.com:8028/stream
-#EXTINF:-1 tvg-chno="828" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/classcnbc.svg" group-title="DTT Italia",Class CNBC
-https://www.dailymotion.com/cdn/live/video/x91c8ww.m3u8?sec=D9OwEfHs-e7O6pQ-qlnROg
-#EXTINF:-1 tvg-chno="833" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/supersix.png" group-title="DTT Italia",SuperSix
-https://5f22d76e220e1.streamlock.net/supersixnew/supersixnew/playlist.m3u8
-#EXTINF:-1 tvg-chno="833.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/iuniortv.png" group-title="DTT Italia",SuperSix - Iunior TV
-https://5db313b643fd8.streamlock.net/iuniortv/iuniortv/playlist.m3u8
-#EXTINF:-1 tvg-chno="833.2" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/eurotv.png" group-title="DTT Italia",SuperSix - Euro TV
-https://5db313b643fd8.streamlock.net/eurotv/eurotv/playlist.m3u8
-#EXTINF:-1 tvg-chno="833.3" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/supersixradio.png" group-title="DTT Italia",SuperSix - SuperSix Radio
-https://onair22.xdevel.com/proxy/xautocloud_nek2_339?mp=/;stream/;
-#EXTINF:-1 tvg-chno="833.4" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/zerounotvmusic.png" group-title="DTT Italia",SuperSix - Zerouno TV Music
-https://64b16f23efbee.streamlock.net/zerounotvmusic/zerounotvmusic/playlist.m3u8
-#EXTINF:-1 tvg-chno="833.5" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/zerounotvnews.png" group-title="DTT Italia",SuperSix - Zerouno TV News
-https://5f22d76e220e1.streamlock.net/01news/01news/playlist.m3u8
-#EXTINF:-1 tvg-chno="833.6" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/medjugorjetvitalia.png" group-title="DTT Italia",SuperSix - Medjugorje TV Italia
-https://5f22d76e220e1.streamlock.net/medjugorjeitaliatv/medjugorjeitaliatv/playlist.m3u8
-#EXTINF:-1 tvg-chno="833.7" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiomedjugorjeitalia.png" group-title="DTT Italia",SuperSix - Radio Medjugorje Italia
-https://5f22d76e220e1.streamlock.net/lagodigarda/lagodigarda/playlist.m3u8
-#EXTINF:-1 tvg-chno="833.8" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/rtmmanduria.png" group-title="DTT Italia",SuperSix - RTM
-https://5f22d76e220e1.streamlock.net/rtm/rtm/playlist.m3u8
-#EXTINF:-1 tvg-chno="833.9" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/telemessina.png" group-title="DTT Italia",SuperSix - Tele Messina
-https://5db313b643fd8.streamlock.net/telemessina/telemessina/playlist.m3u8
-#EXTINF:-1 tvg-chno="833.10" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/italiacable.png" group-title="DTT Italia",SuperSix - ItaliaCable
-https://5f22d76e220e1.streamlock.net/italiacable/italiacable/playlist.m3u8
-#EXTINF:-1 tvg-chno="833.12" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/111tv.png" group-title="DTT Italia",SuperSix - 111 TV
+#EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-chno="60" group-title="Nazionali",Sportitalia Solocalcio (1080p)
+https://edge-001.streamup.eu/sportitalia/sisolocalcio_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-chno="60" group-title="Nazionali",Sportitalia Solocalcio (1080p)
+https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-chno="60" group-title="Nazionali",Sportitalia Solocalcio (720p) [Geo-blocked]
+https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sisolocalcio.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SuperTennis.it@SD" tvg-chno="64" group-title="Nazionali",SuperTennis
+http://57.128.225.206/stream/7/index.m3u8
+#EXTINF:-1 tvg-id="LaCNews24.it@SD" tvg-chno="111" group-title="Calabria",LaC News 24 (720p)
+https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S27391994/HVvPMzy/playlist.m3u8
+#EXTINF:-1 tvg-id="111TV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",111 TV (720p)
 https://5db313b643fd8.streamlock.net/111/111/playlist.m3u8
-#EXTINF:-1 tvg-chno="833.13" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/retetvitalia.png" group-title="DTT Italia",SuperSix - Rete TV Italia
-https://57068da1deb21.streamlock.net/retetvitalia/retetvitalia/playlist.m3u8
-#EXTINF:-1 tvg-chno="833.14" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/supersixradio.png" group-title="DTT Italia",SuperSix - SuperSix Radio
-https://onair22.xdevel.com/proxy/xautocloud_nek2_339?mp=/;stream/;
-#EXTINF:-1 tvg-chno="833.15" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/lombardiatvvintage.png" group-title="DTT Italia",SuperSix - Lombardia TV Vintage
-https://onair22.xdevel.com/proxy/xautocloud_vwdr_335?mp=/;stream/;
-#EXTINF:-1 tvg-chno="833.16" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiomontestella.png" group-title="DTT Italia",SuperSix - Radio Montestella
-https://sr10.inmystream.it/proxy/montestella?mp=/stream
-#EXTINF:-1 tvg-chno="833.17" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/radiomadeo.png" group-title="DTT Italia",SuperSix - Radio Madeo
-https://sr14.inmystream.it/stream/radiomadeo
-#EXTINF:-1 tvg-chno="833.18" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/espananetwork.png" group-title="DTT Italia",SuperSix - Radio España Network
-https://cast3.asurahosting.com/proxy/paolo//stream
-#EXTINF:-1 tvg-chno="883" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/classtvmoda.png" group-title="DTT Italia",Class TV Moda
+#EXTINF:-1 tvg-id="12TVParma.it@SD" tvg-chno="9000" group-title="Altri Canali IT",12 TV Parma (540p) [Not 24/7]
+https://5929b138b139d.streamlock.net/12TVParma/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="50Canale.it@SD" tvg-chno="9000" group-title="Altri Canali IT",50 Canale (720p)
+https://load-balancer.azotosolutions.com/cdnedge37/canale50/playlist.m3u8
+#EXTINF:-1 tvg-id="51RadioTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",51 Radio TV (480p) [Geo-blocked]
+http://wms.shared.streamshow.it/canale51/canale51/playlist.m3u8
+#EXTINF:-1 tvg-id="51RadioTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",51 Radio TV (480p) [Geo-blocked]
+https://59d7d6f47d7fc.streamlock.net/canale51/canale51/playlist.m3u8
+#EXTINF:-1 tvg-id="7Gold.it@SD" tvg-chno="9000" group-title="Altri Canali IT",7 Gold (1080p)
+https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8
+#EXTINF:-1 tvg-id="7RadioVisione.it@HD" tvg-chno="9000" group-title="Altri Canali IT",7 RadioVisione (720p)
+https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="7080TV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",70-80 TV (1080p)
+https://585b674743bbb.streamlock.net/9050/9050/playlist.m3u8
+#EXTINF:-1 tvg-id="A2iTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",A2i TV (1080p)
+https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="ACISportTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",ACI Sport TV (1080p)
+https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
+#EXTINF:-1 tvg-id="Adnkronos.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Adnkronos (720p)
+https://5e73cf528f404.streamlock.net/GR_sport/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="AlmaTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Alma TV (576p)
+http://151.0.207.99:1935/AlmaTv/AlmaTv/playlist.m3u8
+#EXTINF:-1 tvg-id="AltoAdigeTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Alto Adige TV (720p)
+https://5f204aff97bee.streamlock.net/AltoAdigeTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="Antenna2TV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Antenna 2 TV (720p)
+https://58f12ffd2447a.streamlock.net/Antenna2/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="AntennaSicilia.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Antenna Sicilia (720p)
+https://antennasicilialive.cdn.netrw.it/antennasicilialive/hls/ccr/antennasicilia/master.m3u8
+#EXTINF:-1 tvg-id="AntennaSud.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Antenna Sud (720p)
+https://live.antennasudwebtv.it:9443/hls/vod.m3u8
+#EXTINF:-1 tvg-id="AntennaSudExtra.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Antenna Sud Extra (720p)
+https://live.antennasudwebtv.it:9443/hls/vod92.m3u8
+#EXTINF:-1 tvg-id="AntennaTre.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Antenna Tre Veneto (480p) [Geo-blocked]
+https://59d8c0cee6f3d.streamlock.net/antennatreveneto/antennatreveneto.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="AuroraArte.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Aurora Arte (480p)
+https://59d7d6f47d7fc.streamlock.net/auroraarte/auroraarte/playlist.m3u8
+#EXTINF:-1 tvg-id="AzzurraTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Azzurra TV (576p)
+https://ed05.top-ix.org/avtvlive/azzurra/streaming/playlist.m3u8
+#EXTINF:-1 tvg-id="BeJoykids.it@HD" tvg-chno="9000" group-title="Altri Canali IT",BeJoy.kids (1080p)
+https://stream.paroledivita.org/bejoy.m3u8
+#EXTINF:-1 tvg-id="BergamoTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Bergamo TV (1080p)
+https://db142859fd5541b09de25d6507f1f2d3.msvdn.net/live/S17501676/oIxAsgEEA46M/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="BikeChannel.it@HD" tvg-chno="9000" group-title="Altri Canali IT",Bike Channel HD (1080p)
+https://018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/playlist.m3u8
+#EXTINF:-1 tvg-id="Boing.it@HD" tvg-chno="9000" group-title="Altri Canali IT",Boing HD (1080p)
+https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="BoingPlus.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Boing Plus
+http://95.141.36.9:8080/stream/181/index.m3u8
+#EXTINF:-1 tvg-id="BomChannel.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Bom Channel (720p)
+https://5f22d76e220e1.streamlock.net/canale6/canale6/playlist.m3u8
+#EXTINF:-1 tvg-id="CacciaePesca.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Caccia e Pesca (720p)
+http://102.129.186.182:81/cacciapesca/index.m3u8
+#EXTINF:-1 tvg-id="CafeTV24.it@SD" tvg-chno="9000" group-title="Altri Canali IT",CafeTV24 (720p)
+https://srvx1.selftv.video/cafe/live/playlist.m3u8
+#EXTINF:-1 tvg-id="CalabriaTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Calabria TV (1080p)
+https://64b16f23efbee.streamlock.net/calabriatv/calabriatv/playlist.m3u8
+#EXTINF:-1 tvg-id="CameradeiDeputati.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Camera dei Deputati (via RR) (240p)
+https://video-ar.radioradicale.it/diretta/camera2/playlist.m3u8
+#EXTINF:-1 tvg-id="CanaleDieci.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Canale 10 (540p) [Not 24/7]
+http://37.187.142.147:1935/ch10live/high.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="Canale2Altamura.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Canale 2 Altamura (576p) [Not 24/7]
+https://59d7d6f47d7fc.streamlock.net/canale2/canale2/playlist.m3u8
+#EXTINF:-1 tvg-id="Canale7.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Canale 7 (480p)
+http://wms.shared.streamshow.it/canale7/canale7/playlist.m3u8
+#EXTINF:-1 tvg-id="Canale7.it@SD" tvg-chno="9000" group-title="Altri Canali IT",CANALE 7 (480p)
+http://wms.shared.streamshow.it/canale7/mp4:canale7/playlist.m3u8
+#EXTINF:-1 tvg-id="Canale8.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Canale 8 (480p)
+http://wms.shared.streamshow.it/canale8/canale8/playlist.m3u8
+#EXTINF:-1 tvg-id="Canale8.it@SD" tvg-chno="9000" group-title="Altri Canali IT",CANALE 8 (480p)
+http://wms.shared.streamshow.it/canale8/mp4:canale8/playlist.m3u8
+#EXTINF:-1 tvg-id="CartoonNetwork.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Cartoon Network
+http://185.227.34.104/stream/122/index.m3u8
+#EXTINF:-1 tvg-id="Cartoonito.it@HD" tvg-chno="9000" group-title="Altri Canali IT",Cartoonito HD (720p)
+https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="CasaItalia53.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Casa Italia 53 (720p)
+https://ovp-live.akamaized.net/ac115_live/canale3.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Cine34.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Cine 34 [Geo-blocked]
+https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(b6)/index.m3u8
+#EXTINF:-1 tvg-id="Cine34.it@HD" tvg-chno="9000" group-title="Altri Canali IT",Cine34 HD (1080p)
+https://live02-seg.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/index.m3u8
+#EXTINF:-1 tvg-id="ClassCNBC.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Class CNBC (1080p)
+https://www.dailymotion.com/cdn/live/video/x91c8ww.m3u8?sec=D9OwEfHs-e7O6pQ-qlnROg
+#EXTINF:-1 tvg-id="ClassCNBC.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Class CNBC (1080p) [Geo-blocked]
+https://amg14891-amg14891c5-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ClassTVModa.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Class TV Moda (1080p)
 https://www.dailymotion.com/cdn/live/video/x98rt88.m3u8?sec=3FZxZQeceI08NWbQwAxAKdpdnH8gYPtFSg2hr2m8v11-0gQsz2FldP--C6DTACA-
+#EXTINF:-1 tvg-id="ComedyCentral.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Comedy Central (720p)
+http://team-tv.co:81/comedy/index.m3u8
+#EXTINF:-1 tvg-id="CompanyTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Company TV (720p)
+https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/master.m3u8
+#EXTINF:-1 tvg-id="CusanoItaliaTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Cusano Italia TV (720p)
+https://router.xdevel.com/video0s975363-69/stream/playlist.m3u8
+#EXTINF:-1 tvg-chno="9000" group-title="Altri Canali IT",D Television (Antenna 10) (480p)
+https://ssh101.bozztv.com/ssh101/dtelevision/playlist.m3u8
+#EXTINF:-1 tvg-id="DeAKids.it@SD" tvg-chno="9000" group-title="Altri Canali IT",DeA Kids
+http://185.227.34.104/stream/113/index.m3u8
+#EXTINF:-1 tvg-id="DeejayTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Deejay TV (1080p)
+https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
+#EXTINF:-1 tvg-id="DellaTV.it@HD" tvg-chno="9000" group-title="Altri Canali IT",DellaTV (720p)
+https://183.giatvcdn.com/giatvplayout7/giatv-211474/playlist.m3u8
+#EXTINF:-1 tvg-id="Deluxe139.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Deluxe 139 (480p)
+https://59d7d6f47d7fc.streamlock.net/pierstyle/pierstyle/playlist.m3u8
+#EXTINF:-1 tvg-id="DITV80.it@SD" tvg-chno="9000" group-title="Altri Canali IT",DI.TV 80 (720p)
+https://5f22d76e220e1.streamlock.net/ditv80/ditv80/playlist.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Discovery Channel (1080p)
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.it@HD" tvg-chno="9000" group-title="Altri Canali IT",Discovery Channel HD (720p)
+http://102.129.186.182:81/discovery/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryTurbo.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Discovery Turbo (1080p)
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="DonnaTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Donna TV (480p)
+https://streaming.softwarecreation.it/DonnaTv/DonnaTv/playlist.m3u8
+#EXTINF:-1 tvg-id="EliveTVBrescia.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Elive TV Brescia (720p) [Not 24/7]
+https://59d7d6f47d7fc.streamlock.net/elivebresciatv/elivebresciatv/playlist.m3u8
+#EXTINF:-1 tvg-id="EntellaTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Entella TV (720p) [Not 24/7]
+https://5f22d76e220e1.streamlock.net/EntellaTV/EntellaTV/playlist.m3u8
+#EXTINF:-1 tvg-id="EspansioneTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Espansione TV (576p)
+https://b53136fc0d724da78cac7754d601393d.msvdn.net/live/S13070333/lgUidxJCmpO3/playlist.m3u8
+#EXTINF:-1 tvg-id="EsperiaTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Esperia TV (480p)
+http://wms.shared.streamshow.it/esperiatv/esperiatv/playlist.m3u8
+#EXTINF:-1 tvg-id="EsperiaTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Esperia TV (480p) [Not 24/7]
+https://59d7d6f47d7fc.streamlock.net/esperiatv/esperiatv/playlist.m3u8
+#EXTINF:-1 tvg-id="EtnaEspressoChannel.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Etna Espresso Channel (720p)
+https://5db313b643fd8.streamlock.net/Etnachannelponte/Etnachannelponte/playlist.m3u8
+#EXTINF:-1 tvg-id="EuroIndieMusicChartTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Euro Indie Music Chart TV (360p)
+http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8
+#EXTINF:-1 tvg-id="EuroTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Euro TV (720p) [Not 24/7]
+https://5f22d76e220e1.streamlock.net/eurotv/eurotv/playlist.m3u8
+#EXTINF:-1 tvg-id="FanoTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Fano TV (1080p)
+https://5cbd3bc28341f.streamlock.net:444/fanotv_live/_definst_/43DA-3923-9C72-4E9F/playlist.m3u8
+#EXTINF:-1 tvg-id="FMITALIA.it@SD" tvg-chno="9000" group-title="Altri Canali IT",FM ITALIA (1080p)
+https://stream2.xdevel.com/video0s975817-1183/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="GiornaleRadioTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Giornale Radio TV (720p)
+https://5f204aff97bee.streamlock.net/GR_tv/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="GiovanniPaoloTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Giovanni Paolo TV (1080p)
+https://media2021.rtvweb.com/giovannipaolotv/web/playlist.m3u8
+#EXTINF:-1 tvg-id="GOTVCanale163.it@SD" tvg-chno="9000" group-title="Altri Canali IT",GO-TV Canale 163 (720p)
+https://6zklxkbbdw9b-hls-live.mariatvcdn.it/msmotor/2f759512164fc6fe4acbed6a5648993a.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="GoldTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Gold TV (288p)
+https://5a1178b42cc03.streamlock.net/golditalia/golditalia/playlist.m3u8
+#EXTINF:-1 tvg-id="GoldTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Gold TV (576p)
+https://streaming.softwarecreation.it/GoldTv/GoldTv/playlist.m3u8
+#EXTINF:-1 tvg-id="GoldTVSat.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Gold TV Sat (576p)
+https://streaming.softwarecreation.it/GoldTvSat/GoldTvSat/playlist.m3u8
+#EXTINF:-1 tvg-id="GRPVERATV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",GRP VERATV (576p)
+https://webstream.multistream.it/memfs/a3195c96-f884-4c74-924f-2648814fc0b5_output_0.m3u8
+#EXTINF:-1 tvg-id="HorseTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Horse TV (576p)
+https://cdn78-at.azotosolutions.com/cdnedge39/Canale4/master.m3u8
+#EXTINF:-1 tvg-id="HorseTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Horse TV (576p)
+https://squirrel.cdn.plenitas.pro/hprse-es/hls/master.m3u8
+#EXTINF:-1 tvg-id="IcaroTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Icaro TV (720p) [Not 24/7]
+https://59d7d6f47d7fc.streamlock.net/icarotv/icarotv/playlist.m3u8
+#EXTINF:-1 tvg-id="InterTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Inter TV (1080p)
+https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
+#EXTINF:-1 tvg-id="Italia2.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Italia 2 (480p) [Geo-blocked]
+https://59d7d6f47d7fc.streamlock.net/italia2/italia2/playlist.m3u8
+#EXTINF:-1 tvg-id="Italia2.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Italia 2 [Geo-blocked]
+https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(i2)/index.m3u8
+#EXTINF:-1 tvg-id="Italia2TV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Italia 2 TV (480p) [Geo-blocked]
+http://wms.shared.streamshow.it/italia2/mp4:italia2/playlist.m3u8
+#EXTINF:-1 tvg-id="Italia7.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Italia 7 (576p)
+http://151.0.207.99:1935/italia7/italia7/playlist.m3u8
+#EXTINF:-1 tvg-id="ItalianFishingTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Italian Fishing TV (1080p)
+https://fms.premio.link/fishingtv/playlist.m3u8
+#EXTINF:-1 tvg-id="Italiana.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Italiana (1080p)
+https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
+#EXTINF:-1 tvg-id="IuniorTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Iunior TV (1080p)
+https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/chunklist_w774879328.m3u8
+#EXTINF:-1 tvg-id="IuniorTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Iunior TV (720p) [Not 24/7]
+https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/playlist.m3u8
+#EXTINF:-1 tvg-id="Juwelo.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Juwelo Italia (480p)
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/7841/7841_264_live.m3u8
+#EXTINF:-1 tvg-id="KissKissNapoliTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Kiss Kiss Napoli TV (720p)
+https://58f12ffd2447a.streamlock.net/KKTVNapoli/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="KissKissTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Kiss Kiss TV (1080p)
+https://58f12ffd2447a.streamlock.net/KKMulti/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="KissKissTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Kiss Kiss TV (720p)
+https://58f12ffd2447a.streamlock.net/KKTV01/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="KissKissTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Kiss Kiss TV (720p)
+https://59253971be783.streamlock.net/KissKissTV/KissKissTV.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="LaltroCorriereTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",L'altro Corriere TV (720p)
+https://52ee6512fee4427889eba89957975fa0.msvdn.net/live/S24350460/BEj8ZmQiQ9UG/playlist.m3u8
+#EXTINF:-1 tvg-id="LaltroCorriereTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",L'altro Corriere TV (720p)
+https://stream.cp.ets-sistemi.it:1936/laltrocorriere-tv/laltrocorriere-tv/playlist.m3u8
+#EXTINF:-1 tvg-id="LaCTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",La C TV (720p)
+https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S47282891/JWjL3xqPf4bX/playlist.m3u8
+#EXTINF:-1 tvg-id="LaNuovaTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",La Nuova TV (1080p)
+https://play.video.serverroom.net/lanuovatvbas/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="LaNuovaTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",La Nuova TV (720p)
+https://5dcabf026b188.streamlock.net/lanuovatvbas/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="LaTR3Marsala.it@SD" tvg-chno="9000" group-title="Altri Canali IT",La TR3 Marsala (720p)
+https://tsw.streamingwebtv24.it:1936/eslife1/eslife1/playlist.m3u8
+#EXTINF:-1 tvg-id="LazioStyleChannel.it@HD" tvg-chno="9000" group-title="Altri Canali IT",Lazio Style Channel HD (720p)
+https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="LazioTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Lazio TV (576p)
+http://151.0.207.99:1935/live/LAZIOTV12/playlist.m3u8
+#EXTINF:-1 tvg-id="LazioTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Lazio TV (576p)
+https://streaming.softwarecreation.it/LazioTv/LazioTv/playlist.m3u8
+#EXTINF:-1 tvg-id="LeCronacheTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Le Cronache TV (720p)
+http://77.68.40.210:8888/hls/cronache.m3u8
+#EXTINF:-1 tvg-id="LeCronacheTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Le Cronache TV (720p)
+http://stucazz.com:8888/hls/cronache.m3u8
+#EXTINF:-1 tvg-id="LiraTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Lira TV (1080p)
+https://a928c0678d284da5b383f29ecc5dfeec.msvdn.net/live/S57315730/8kTBWibNteJA/playlist.m3u8
+#EXTINF:-1 tvg-id="LiraTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Lira TV (720p) [Not 24/7]
+https://5d79ae45bc63b.streamlock.net/Liratv/Liratv/playlist.m3u8
+#EXTINF:-1 tvg-id="LombardiaTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Lombardia TV (720p)
+https://5db313b643fd8.streamlock.net/lmbiatv/lmbiatv/playlist.m3u8
+#EXTINF:-1 tvg-id="m2oTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",m2o TV (1080p)
+https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8
+#EXTINF:-1 tvg-id="MadeinBOTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",MadeinBO TV (1080p)
+https://srvx1.selftv.video/dmchannel/live/playlist.m3u8
+#EXTINF:-1 tvg-id="MariaVisionItalia.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Maria Vision (1080p)
+https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:CHANNEL_2/playlist.m3u8
+#EXTINF:-1 tvg-id="MediasetItalia.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Mediaset Italia (1080p)
+https://d3k8wzt41aflvx.cloudfront.net/MediasetEU/Live.m3u8
+#EXTINF:-1 tvg-id="MediasetItalia.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Mediaset Italia [Geo-blocked]
+https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(i2)/index.m3u8
+#EXTINF:-1 tvg-id="MediasetItalia.it@Australia" tvg-chno="9000" group-title="Altri Canali IT",Mediaset Italia Australia (1080p)
+https://d3k8wzt41aflvx.cloudfront.net/Mediaset_AU/Live.m3u8
+#EXTINF:-1 tvg-id="MediasetItalia.it@USA" tvg-chno="9000" group-title="Altri Canali IT",Mediaset Italia USA (1080p)
+https://d3k8wzt41aflvx.cloudfront.net/MediasetUSA/Live.m3u8
+#EXTINF:-1 tvg-id="MediterraniaTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",MediterraniaTV (1080p)
+https://59bb40cf810aa.streamlock.net:4443/streamingvincente/streamingvincente/playlist.m3u8
+#EXTINF:-1 tvg-id="MedjugorjeItaliaTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Medjugorje Italia TV (480p)
+https://5f22d76e220e1.streamlock.net/medjugorjeitaliatv/medjugorjeitaliatv/playlist.m3u8
+#EXTINF:-1 tvg-id="MilanTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Milan TV (720p)
+http://team-tv.co:81/milan/index.m3u8
+#EXTINF:-1 tvg-id="MinformoTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Minformo TV (720p)
+https://5db313b643fd8.streamlock.net/MinformoTV/MinformoTV/playlist.m3u8
+#EXTINF:-1 tvg-id="NauticalChannel.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Nautical Channel (576p)
+https://cdn78-at.azotosolutions.com/cdnedge39/Canale2/master.m3u8
+#EXTINF:-1 tvg-id="NauticalChannel.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Nautical Channel (576p)
+https://squirrel.cdn.plenitas.pro/nautical-es/hls/master.m3u8
+#EXTINF:-1 tvg-id="NickJr.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Nick Jr.
+https://streamer-jv9.pages.dev/italy/nickjr.m3u
+#EXTINF:-1 tvg-id="NickJr.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Nick Jr. (720p)
+http://102.129.186.182:81/nick/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Nickelodeon
+http://185.227.34.104/stream/117/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Nickelodeon
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F30393892159798f5cebb7c
+#EXTINF:-1 tvg-id="NTN.it@SD" tvg-chno="9000" group-title="Altri Canali IT",NTN (720p)
+https://stream4.xdevel.com/video0s975955-782/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="Odeon24.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Odeon 24 (288p)
+https://streaming.softwarecreation.it/Odeon/Odeon/playlist.m3u8
+#EXTINF:-1 tvg-id="Odeon24.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Odeon 24 (576p)
+https://5f11919dca3bd.streamlock.net/odeonjump/_definst_/odeonjump/playlist.m3u8
+#EXTINF:-1 tvg-id="OndaNovaraTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Onda Novara TV (720p) [Not 24/7]
+https://585b674743bbb.streamlock.net/9006/9006/master.m3u8
+#EXTINF:-1 tvg-id="OndaTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Onda TV (568p)
+https://5926fc9c7c5b2.streamlock.net/9040/9040/chunklist_w1373908906.m3u8
+#EXTINF:-1 tvg-id="OrlerTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Orler TV (420p) [Not 24/7]
+https://w1.mediastreaming.it/orlertv/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="OttoChannel.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Otto Channel (480p)
+https://ottop-live-meride.akamaized.net/hls/live/2039996/ch1/playlist.m3u8
+#EXTINF:-1 tvg-id="PaciContemporaryChannel.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Paci Contemporary Channel (720p)
+https://5f22d76e220e1.streamlock.net/pacicontemporarychannel/pacicontemporarychannel/playlist.m3u8
+#EXTINF:-1 tvg-id="PadrePioTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Padre Pio TV (1080p)
+https://600f07e114306.streamlock.net/PadrePioTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="ParadiseTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Paradise TV [Geo-blocked]
+https://tsw.streamingwebtv24.it:1936/paradisetv/paradisetv/playlist.m3u8
+#EXTINF:-1 tvg-id="ParolediVita.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Parole di Vita (1080p)
+https://stream.paroledivita.org/paroledivita.m3u8
+#EXTINF:-1 tvg-id="PassioneLotto.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Passione Lotto (300p)
+http://185.63.52.103:8080/hls/passionelotto/1_2/index.m3u8
+#EXTINF:-1 tvg-id="PeerTVAltoAdige.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Peer TV Alto Adige (1280p)
+https://iptv.peer.biz/live/peertv-it.m3u8
+#EXTINF:-1 tvg-id="PeerTVSouthTyrol.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Peer TV South Tyrol (1280p)
+https://iptv.peer.biz/live/peertv-en.m3u8
+#EXTINF:-1 tvg-id="PeerTVSudtirol.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Peer TV Südtirol (1080p)
+https://iptv.peer.biz/live/peertv.m3u8
+#EXTINF:-1 tvg-id="PescaeCaccia.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Pesca e Caccia (720p)
+http://102.129.186.182:81/pescacaccia/index.m3u8
+#EXTINF:-1 tvg-id="PrimaTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Prima TV Sicilia (720p)
+https://5db313b643fd8.streamlock.net/PrimaTV/PrimaTV/playlist.m3u8
+#EXTINF:-1 tvg-id="PrimaFree.it@SD" tvg-chno="9000" group-title="Altri Canali IT",PrimaFree (720p)
+https://5f22d76e220e1.streamlock.net/primafree/primafree/playlist.m3u8
+#EXTINF:-1 tvg-id="PrimAntennaTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",PrimAntenna TV (720p)
+https://5f22d76e220e1.streamlock.net/primantenna14/primantenna14/playlist.m3u8
+#EXTINF:-1 tvg-id="Primocanale.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Primocanale (1080p) [Not 24/7]
+https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="PromovideoTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Promovideo TV (486p)
+https://media2021.rtvweb.com/promovideo_web/promovideo/playlist.m3u8
+#EXTINF:-1 tvg-id="QuartoCanaleFlegreo.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Quarto Canale Flegreo (720p)
+https://live.mariatvcdn.com/dialogos/171e41deedf405f10c7dd6311387fb43.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="Radio51TV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Radio 51 TV (480p) [Geo-blocked]
+http://178.32.140.155/canale51/canale51/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioBirikinaTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Radio Birikina TV (720p) [Not 24/7]
+https://56b50ada2d659.streamlock.net/RadioBirikinaTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioBrunoTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Radio Bruno TV (720p)
+http://stream7.xdevel.com/video0s975758-1051/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioCapitalTiVu.it@HD" tvg-chno="9000" group-title="Altri Canali IT",Radio Capital TiVu (720p)
+https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8
+#EXTINF:-1 tvg-id="Radiofreccia.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Radio Freccia TV (1080p)
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_video.m3u8
+#EXTINF:-1 tvg-id="Radiofreccia.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Radio Freccia TV (1080p)
+https://streamcdnb1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_video.m3u8
+#EXTINF:-1 tvg-id="RadioIbizaTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Radio Ibiza TV (720p) [Not 24/7]
+https://5929b138b139d.streamlock.net/RadioIbizaTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioIglesias.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Radio Iglesias (576p) [Geo-blocked]
+http://wms.shared.streamshow.it/visualradio/mp4:visualradio/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioIglesiasSardegna.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Radio Iglesias Sardegna (576p) [Geo-blocked]
+https://59d7d6f47d7fc.streamlock.net/visualradio/visualradio/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioMonteCarloTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Radio Monte Carlo TV
+http://95.141.36.9:8080/stream/180/index.m3u8
+#EXTINF:-1 tvg-id="RadioNorbaTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Radio Norba TV (1080p)
+https://stream12.xdevel.com/video0s975885-2349/stream/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="RadioNumberOne.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Radio Number One (720p) [Not 24/7]
+https://56b50ada2d659.streamlock.net/RN1TV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioPiterPanTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Radio Piter Pan TV (720p) [Not 24/7]
+https://58d921499d3d3.streamlock.net/RadioPiterpanTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-chno="9000" group-title="Altri Canali IT",Radio Radicale TV (240p) [Not 24/7]
+https://video-ar.radioradicale.it/diretta/padtv2/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioStudioDeltaTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Radio Studio Delta TV (1080p) [Not 24/7]
+https://5ce9406b73c33.streamlock.net/RSD/ngrp:livestream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioTaorminaSicilia.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Radio Taormina Sicilia (720p) [Not 24/7]
+https://stream2.xdevel.com/video1s3-7/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioTVSerieA.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Radio TV Serie A
+https://tinyurl.com/RadioTVSerieA
+#EXTINF:-1 tvg-id="RadioZeta.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Radio Zeta TV (1080p)
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist_video.m3u8
+#EXTINF:-1 tvg-id="RadioZeta.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Radio Zeta TV (1080p)
+https://streamcdnb1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist_video.m3u8
+#EXTINF:-1 tvg-id="RaiGulp.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Rai Gulp (1080p)
+http://5.180.164.197:8080/RAIGULP/index.m3u8
+#EXTINF:-1 tvg-id="RaiGulp.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Rai Gulp (576p)
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746953
+#EXTINF:-1 tvg-id="RaiItalia.it@EuropeAfrica" tvg-chno="9000" group-title="Altri Canali IT",Rai Italia (1080p)
+https://d3k8wzt41aflvx.cloudfront.net/RAIEU/Live.m3u8
+#EXTINF:-1 tvg-id="RaiItalia.it@Australia" tvg-chno="9000" group-title="Altri Canali IT",Rai Italia Australia (1080p)
+https://d3k8wzt41aflvx.cloudfront.net/RAIHD/Live.m3u8
+#EXTINF:-1 tvg-id="RaiItalia.it@NorthAmericas" tvg-chno="9000" group-title="Altri Canali IT",Rai Italia North Americas (1080p)
+http://138.59.177.78:9999/play/a0gf/index.m3u8
+#EXTINF:-1 tvg-id="RaiItalia.it@NorthAmericas" tvg-chno="9000" group-title="Altri Canali IT",Rai Italia North Americas (1080p)
+https://d3k8wzt41aflvx.cloudfront.net/RAIUSA/Live.m3u8
+#EXTINF:-1 tvg-id="RaiItalia.it@SouthAmericas" tvg-chno="9000" group-title="Altri Canali IT",Rai Italia South Americas (1080p)
+https://d3k8wzt41aflvx.cloudfront.net/RAISA/Live.m3u8
+#EXTINF:-1 tvg-id="RaiSudtirol.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Rai Sudtirol (1080p)
+https://wzstreaming.rai.it/TVlive/smil:liveStream.smil/index.m3u8
+#EXTINF:-1 tvg-id="RaiWorldPremium.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Rai World Premium (1080p)
+https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
+#EXTINF:-1 tvg-id="RaiYoyo.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Rai Yoyo
+http://95.141.36.9:8080/stream/156/index.m3u8
+#EXTINF:-1 tvg-id="RDSSocialTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",RDS Social TV (720p)
+https://stream.rdstv.radio/out/v1/ec85f72b87f04555aa41d616d5be41dc/index.m3u8
+#EXTINF:-1 tvg-id="ReggioTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",ReggioTV (480p) [Not 24/7]
+https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/playlist.m3u8
+#EXTINF:-1 tvg-id="Rete55.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Rete 55
+https://live1.giocabet.tv/stream/6/index.m3u8
+#EXTINF:-1 tvg-id="Rete55.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Rete 55 (720p) [Not 24/7]
+https://stream.internet.one/Rete55_Live/index.m3u8
+#EXTINF:-1 tvg-id="Rete8.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Rete 8 (1080p)
+https://64b16f23efbee.streamlock.net/rete8/rete8/playlist.m3u8
+#EXTINF:-1 tvg-id="ReteBiellaTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Rete Biella TV (720p) [Not 24/7]
+https://sb.top-ix.org/retebiella/streaming/playlist.m3u8
+#EXTINF:-1 tvg-id="ReteOro.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Rete Oro (720p) [Not 24/7]
+https://5926fc9c7c5b2.streamlock.net/9094/9094/playlist.m3u8
+#EXTINF:-1 tvg-id="ReteTVItalia.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Rete TV Italia (1080p)
+https://57068da1deb21.streamlock.net/retetvitalia/retetvitalia/playlist.m3u8
+#EXTINF:-1 tvg-id="Retemia.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Retemia (720p) [Not 24/7]
+https://5db313b643fd8.streamlock.net/Retemia/Retemia/playlist.m3u8
+#EXTINF:-1 tvg-id="Reteveneta.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Reteveneta (480p)
+https://59d7d6f47d7fc.streamlock.net/reteveneta/reteveneta/playlist.m3u8
+#EXTINF:-1 tvg-id="RomanticaTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Romantica TV (1080p)
+https://stream10.xdevel.com/video0s977363-1901/stream/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="RossiniTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Rossini TV (720p)
+https://5cbd3bc28341f.streamlock.net:444/rossinitv_live/944A-63A6-9EB8-4492/playlist.m3u8
+#EXTINF:-1 tvg-id="RTL1025Best.it@SD" tvg-chno="9000" group-title="Altri Canali IT",RTL 102.5 Best (1080p)
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S76960628/OEPHRUIctA0M/playlist_video.m3u8
+#EXTINF:-1 tvg-id="RTL1025BroSis.it@SD" tvg-chno="9000" group-title="Altri Canali IT",RTL 102.5 Bro&Sis (1080p)
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S75007890/MUGHuxc9dQ3b/playlist_video.m3u8
+#EXTINF:-1 tvg-id="RTL1025Caliente.it@SD" tvg-chno="9000" group-title="Altri Canali IT",RTL 102.5 Caliente (1080p)
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S8448465/zTYa1Z5Op9ue/playlist_video.m3u8
+#EXTINF:-1 tvg-id="RTL1025Disco.it@SD" tvg-chno="9000" group-title="Altri Canali IT",RTL 102.5 Disco (1080p)
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S51100361/0Fb4R3k82b5Z/playlist_video.m3u8
+#EXTINF:-1 tvg-id="RTL1025Napule.it@SD" tvg-chno="9000" group-title="Altri Canali IT",RTL 102.5 Napulè (1080p)
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S27134503/0f9AhuwKlhnZ/playlist_video.m3u8
+#EXTINF:-1 tvg-id="RTL1025Traffic.it@SD" tvg-chno="9000" group-title="Altri Canali IT",RTL 102.5 Traffic (1080p)
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/playlist_video.m3u8
+#EXTINF:-1 tvg-id="RTL1025TV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",RTL 102.5 TV (1080p)
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_video.m3u8
+#EXTINF:-1 tvg-id="RTMTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",RTM TV (1080p)
+https://5f22d76e220e1.streamlock.net/rtm/rtm/playlist.m3u8
+#EXTINF:-1 tvg-id="RTP.it@SD" tvg-chno="9000" group-title="Altri Canali IT",RTP (404p)
+https://flash2.xdevel.com/rtptv/rtptv/playlist.m3u8
+#EXTINF:-1 tvg-id="RTTRTrento.it@SD" tvg-chno="9000" group-title="Altri Canali IT",RTTR Trento (720p)
+https://5f204aff97bee.streamlock.net/RTTRlive/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="RTV38.it@SD" tvg-chno="9000" group-title="Altri Canali IT",RTV38 (576p)
+https://845d8509d2cb4f249dd0b2ae5755b6c2.msvdn.net/rtv38/rtv38_live_main/mainabr/rtv38_live_main/main_576/chunks_dvr.m3u8
+#EXTINF:-1 tvg-id="RTV38.it@SD" tvg-chno="9000" group-title="Altri Canali IT",RTV38 (576p)
+https://streamcdne1-845d8509d2cb4f249dd0b2ae5755b6c2.msvdn.net/rtv38/rtv38_live_main/mainabr/rtv38_live_main/main_576/chunks_dvr.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaAction.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Sky Cinema Action
+http://109.169.87.42:8080/stream/26/index.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaCollection.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Sky Cinema Collection
+http://109.169.87.42:8080/stream/18/index.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaDue.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Sky Cinema Due
+http://109.169.87.42:8080/stream/10/index.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaFamily.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Sky Cinema Family
+http://109.169.87.42:8080/stream/22/index.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaSuspense.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Sky Cinema Suspense
+http://109.169.87.42:8080/stream/30/index.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaUno.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Sky Cinema Uno
+http://109.169.87.42:8080/stream/2/index.m3u8
+#EXTINF:-1 tvg-id="SkySportF1.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Sky Sport F1
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F22890389722acc4573933d
+#EXTINF:-1 tvg-id="Stereo5TV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Stereo 5 TV (720p)
+https://stream1.aswifi.it/stereo5/live/index.m3u8
+#EXTINF:-1 tvg-id="SuperSix.it@SD" tvg-chno="9000" group-title="Altri Canali IT",SuperSix Lombardia (720p)
+https://5db313b643fd8.streamlock.net/SUPERSIXLombardia/SUPERSIXLombardia/playlist.m3u8
+#EXTINF:-1 tvg-id="T9.it@SD" tvg-chno="9000" group-title="Altri Canali IT",T9 (288p)
+https://streaming.softwarecreation.it/tnove/tnove/playlist.m3u8
+#EXTINF:-1 tvg-id="TaurianovaTV.it@HD" tvg-chno="9000" group-title="Altri Canali IT",Taurianova TV (720p)
+https://5f22d76e220e1.streamlock.net/taurianovatv/taurianovatv/playlist.m3u8
+#EXTINF:-1 tvg-id="TeatroTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Teatro TV (720p)
+https://m.iostream.it/hls/teatrotv/teatrotv.m3u8
+#EXTINF:-1 tvg-id="TeleAbruzzo.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Tele Abruzzo (384p)
+http://uk4.streamingpulse.com:1935/TeleabruzzoTV/TeleabruzzoTV/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleLiguriaSud.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Tele Liguria Sud (576p)
+https://5f22d76e220e1.streamlock.net/tls/tls/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleOne16.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Tele One 16 (1080p)
+https://648026e87a75e.streamlock.net/teleone/teleone/playlist.m3u8
+#EXTINF:-1 tvg-id="Telepavia.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Tele Pavia (720p)
+http://wms.shared.streamshow.it/telepavia/telepavia/playlist.m3u8
+#EXTINF:-1 tvg-id="TelePegasoCatania.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Tele Pegaso Catania (404p) [Not 24/7]
+https://flash2.xdevel.com/telepegasocanale812/telepegasocanale812/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleQuattro.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Tele Quattro (480p) [Not 24/7]
+http://wms.shared.streamshow.it/telequattro/telequattro/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleQuattro.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Tele Quattro (720p)
+https://59d7d6f47d7fc.streamlock.net/telequattro/telequattro/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleRadioSciacca.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Tele Radio Sciacca (240p) [Not 24/7]
+http://5cbd3bc28341f.streamlock.net:1935/trs_live/teleradiosciacca-tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TSNTeleSondrioNews.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Tele Sondrio News (480p) [Not 24/7]
+https://59d8c0cee6f3d.streamlock.net/tsn/tsn_mobile/playlist.m3u8
+#EXTINF:-1 tvg-id="Teleacras.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Teleacras (576p)
+https://5cbd3bc28341f.streamlock.net:444/teleacras/live/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleArena.it@SD" tvg-chno="9000" group-title="Altri Canali IT",TeleArena (480p)
+https://5ce9406b73c33.streamlock.net/TeleArena/TeleArena.stream/playlist.m3u8
+#EXTINF:-1 tvg-chno="9000" group-title="Altri Canali IT",TeleCampione [Geo-blocked]
+https://5f22d76e220e1.streamlock.net/telecampione/telecampione/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleChiara.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Telechiara (720p)
+http://fms.tvavicenza.it:1935/telechiara/diretta/playlist.m3u8
+#EXTINF:-1 tvg-id="TelecityLombardia.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Telecity Lombardia (1080p)
+https://64b16f23efbee.streamlock.net/telecitylombardia/telecitylombardia/playlist.m3u8
+#EXTINF:-1 tvg-id="TelecolorLombardia.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Telecolor Lombardia (1080p) [Not 24/7]
+https://1aadf145546f475282c5b4e658c0ac4b.msvdn.net/live/324149/hlbAWtl/playlist.m3u8
+#EXTINF:-1 tvg-id="Telefoggia.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Telefoggia (480p) [Not 24/7]
+http://wms.shared.streamshow.it/telefoggia/mp4:telefoggia/playlist.m3u8
+#EXTINF:-1 tvg-id="Telefoggia.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Telefoggia (480p) [Not 24/7]
+https://59d7d6f47d7fc.streamlock.net/telefoggia/telefoggia/playlist.m3u8
+#EXTINF:-1 tvg-chno="9000" group-title="Altri Canali IT",TeleFormula (720p) [Not 24/7]
+https://wms60.tecnoxia.com/radiof/abr_radioftele/playlist.m3u8
+#EXTINF:-1 tvg-id="Telefriuli.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Telefriuli (1080p)
+https://5757bf2aa08e42248fb9b9d620f5d900.msvdn.net/live/S11646715/pE3ax0lT0rBd/playlist.m3u8
+#EXTINF:-1 tvg-id="Telegela647.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Telegela 647 (720p)
+https://64b16f23efbee.streamlock.net/telegela/telegela/playlist.m3u8
+#EXTINF:-1 tvg-id="Telegranda.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Telegranda (720p) [Not 24/7]
+http://live.sloode.com:1935/telegranda_live/C2AD-0664-DC75-4744/playlist.m3u8
+#EXTINF:-1 tvg-id="Telejato.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Telejato (720p)
+https://telejato.liberotratto.com/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="Teleliberta.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Teleliberta (486p) [Not 24/7]
+https://api.new.livestream.com/accounts/17114188/events/4902226/live.m3u8
+#EXTINF:-1 tvg-id="TeleMajg.it@SD" tvg-chno="9000" group-title="Altri Canali IT",TeleMajg (480p)
+https://59d7d6f47d7fc.streamlock.net/telemajg/telemajg/playlist.m3u8
+#EXTINF:-1 tvg-id="Telemantova.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Telemantova (1080p)
+https://5ce9406b73c33.streamlock.net/TeleMantova/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleMistretta.it@SD" tvg-chno="9000" group-title="Altri Canali IT",TeleMistretta (1080p)
+https://live.mariatvcdn.com/telemistretta/8fbcd205ada81b295ee6c211c3a80dde.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="Telemolise.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Telemolise (1080p)
+http://185.202.128.1:1935/TelemoliseStream/telemoliseTV.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="Telemontecarlo.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Telemontecarlo (720p)
+https://stream10.xdevel.com/video17s975955-2173/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="teleMonteneve.it@SD" tvg-chno="9000" group-title="Altri Canali IT",teleMonteneve (480p) [Not 24/7]
+http://wms.shared.streamshow.it:1935/telemonteneve/telemonteneve/live.m3u8
+#EXTINF:-1 tvg-id="Telenord.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Telenord (576p) [Not 24/7]
+https://5db313b643fd8.streamlock.net/Telenord/Telenord/playlist.m3u8
+#EXTINF:-1 tvg-id="Telenova.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Telenova (720p)
+https://64b16f23efbee.streamlock.net/telenova/telenova/playlist.m3u8
+#EXTINF:-1 tvg-id="Telepace1.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Telepace 1 (1080p)
+https://jk3lz2bwlw79-hls-live.mariatvcdn.it/teleradiopace1/efcc8fc46cab26315ce3f5845d76008f.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="Telepace2.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Telepace 2 (1080p)
+https://zkpywrbgdbeg-hls-live.mariatvcdn.it/teleradiopace2/254c9b5c52a73a94ef0f6169cbd05dc2.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="Telepace3.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Telepace 3 (1080p)
+https://932y4273djv8-hls-live.mariatvcdn.it/teleradiopace3/d2274c22e9ee09eb2eda01ed0496f8f5.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="Telepace4.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Telepace 4 (1080p)
+https://j78dpr7nyq5r-hls-live.mariatvcdn.it/teleradiopace4/13d74f2cfe921bfbc262697203d47d8f.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="TelepaceTrento.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Telepace Trento (540p)
+https://5a1178b42cc03.streamlock.net/telepacetrento/telepacetrento/playlist.m3u8
+#EXTINF:-1 tvg-id="Telepavia.it@SD" tvg-chno="9000" group-title="Altri Canali IT",telePAVIA (720p)
+http://wms.shared.streamshow.it/telepavia/mp4:telepavia/playlist.m3u8
+#EXTINF:-1 tvg-id="Telepavia.it@SD" tvg-chno="9000" group-title="Altri Canali IT",telePAVIA (720p)
+http://wms.shared.streamshow.it:1935/telepavia/telepavia/live.m3u8
+#EXTINF:-1 tvg-id="TeleRama.it@SD" tvg-chno="9000" group-title="Altri Canali IT",TeleRama (576p)
+https://58d921499d3d3.streamlock.net/TeleRama/livestream/playlist.m3u8
+#EXTINF:-1 tvg-chno="9000" group-title="Altri Canali IT",TeleRegione 118 (576p)
+https://streaming.softwarecreation.it/TR118/TR118/playlist.m3u8
+#EXTINF:-1 tvg-id="Teleromagna.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Teleromagna (480p)
+https://livetr.teleromagna.it/teleromagna/live/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleSanDomenico.it@SD" tvg-chno="9000" group-title="Altri Canali IT",TeleSanDomenico (1080p)
+https://stream.mariatvcdn.com/tsd/7c59373bfdb38201b9215ff86f0ce6af.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="Telestense.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Telestense (720p)
+https://5e73cf528f404.streamlock.net/TeleEstense/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="TelesudTrapani.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Telesud Trapani (720p) [Not 24/7]
+http://5cbd3bc28341f.streamlock.net:1935/telesud/live/playlist.m3u8
+#EXTINF:-1 tvg-id="TelesudTrapani.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Telesud Trapani (720p) [Not 24/7]
+https://5cbd3bc28341f.streamlock.net:444/telesud/live/playlist.m3u8
+#EXTINF:-1 tvg-id="Teletricolore.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Teletricolore (480p) [Not 24/7]
+https://59d7d6f47d7fc.streamlock.net/rs2/rs2/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleTusciaSabina2000.it@SD" tvg-chno="9000" group-title="Altri Canali IT",TeleTusciaSabina 2000 (576p) [Not 24/7]
+http://ts2000tv.streaming.nextware.it:8081/ts2000tv/ts2000tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Televallo.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Televallo (576p)
+https://5cbd3bc28341f.streamlock.net:444/televallo/live/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleVenezia.it@SD" tvg-chno="9000" group-title="Altri Canali IT",TeleVenezia (576p)
+https://59d8c0cee6f3d.streamlock.net/televenezia/televenezia/playlist.m3u8
+#EXTINF:-1 tvg-id="TLTMolise.it@SD" tvg-chno="9000" group-title="Altri Canali IT",TLT Molise (1080p)
+https://5f22d76e220e1.streamlock.net/tltmolise/tltmolise/playlist.m3u8
+#EXTINF:-1 tvg-id="TopCrime.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Top Crime [Geo-blocked]
+https://live3-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(lt)/index.m3u8
+#EXTINF:-1 tvg-id="TRSport.it@SD" tvg-chno="9000" group-title="Altri Canali IT",TR Sport (480p)
+https://livetr.teleromagna.it/mia/live/playlist.m3u8
+#EXTINF:-1 tvg-id="TrentinoTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Trentino TV (720p) [Not 24/7]
+https://5e73cf528f404.streamlock.net/TrentinoTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="TSNTeleSondrioNews.it@SD" tvg-chno="9000" group-title="Altri Canali IT",TSN Tele Sondrio News (480p) [Not 24/7]
+http://wms.shared.streamshow.it/tsn/tsn_mobile/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCampane1.it@SD" tvg-chno="9000" group-title="Altri Canali IT",TV Campane 1 (720p)
+https://eu1.servers10.com:8081/8032/index.m3u8
+#EXTINF:-1 tvg-id="TVPrato.it@SD" tvg-chno="9000" group-title="Altri Canali IT",TV Prato (1080p)
+https://live.mariatvcdn.com/tvprato/2db0dd5674586686a867ec52c3aa8e06.sdp/index.m3u8
+#EXTINF:-1 tvg-id="TVQuiModena.it@SD" tvg-chno="9000" group-title="Altri Canali IT",TV Qui (Modena) (480p)
+https://59d7d6f47d7fc.streamlock.net/tvqui/tvqui/playlist.m3u8
+#EXTINF:-1 tvg-id="TVSei.it@SD" tvg-chno="9000" group-title="Altri Canali IT",TV Sei (576p) [Not 24/7]
+http://185.202.128.1:1935/Tv6Stream/tv6TV.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="TVYesItalia.it@SD" tvg-chno="9000" group-title="Altri Canali IT",TV Yes Italia (720p)
+https://stream1.aswifi.it/radioyes/live/index.m3u8
+#EXTINF:-1 tvg-id="TV7Benevento.it@SD" tvg-chno="9000" group-title="Altri Canali IT",TV7 Benevento (288p) [Not 24/7]
+http://streaming.senecadot.com/live/flv:tv7.sdp/playlist.m3u8
+#EXTINF:-1 tvg-chno="9000" group-title="Altri Canali IT",TV7 Meteo (404p)
+https://www.gruppotv7.com:8090/hls/meteo.m3u8
+#EXTINF:-1 tvg-id="TV7Triveneta.it@SD" tvg-chno="9000" group-title="Altri Canali IT",TV7 Triveneta (562p)
+https://www.gruppotv7.com:8090/hls/ireporter.m3u8
+#EXTINF:-1 tvg-id="tv9Telemaremma.it@HD" tvg-chno="9000" group-title="Altri Canali IT",tv9 Telemaremma (576p)
+https://rtmp-live-ingest-us-east-1-universe-dacast-com.akamaized.net/transmuxv1/streams/2095a288-1384-ed2e-5da0-278ccbb72295.m3u8
+#EXTINF:-1 tvg-id="TVAVicenza.it@SD" tvg-chno="9000" group-title="Altri Canali IT",TVA (Vicenza) (720p)
+http://fms.tvavicenza.it:1935/live/diretta_1/playlist.m3u8
+#EXTINF:-1 tvg-id="TVL.it@SD" tvg-chno="9000" group-title="Altri Canali IT",TVL (720p) [Not 24/7]
+https://live.mariatvcdn.com/mariatvcdn/70564e1c6884c007c76f0c128d679eed.sdp/playlist.m3u8
+#EXTINF:-1 tvg-chno="9000" group-title="Altri Canali IT",TVR Sicilia HD (1080p) [Not 24/7]
+https://ssh101.bozztv.com/ssh101/televita/playlist.m3u8
+#EXTINF:-1 tvg-id="TVRS.it@SD" tvg-chno="9000" group-title="Altri Canali IT",TVRS (576p) [Not 24/7]
+http://wms.shared.streamshow.it:1935/tvrs/tvrs/live.m3u8
+#EXTINF:-1 tvg-id="UmbriaTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Umbria TV (576p) [Not 24/7]
+https://umbriatv.stream.rubidia.it:8083/live/umbriatv/playlist.m3u8
+#EXTINF:-1 tvg-id="UniNettunoUniversityTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",UniNettuno University TV (720p)
+https://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8
+#EXTINF:-1 tvg-id="Value24TV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Value 24 TV (1080p)
+https://5f22d76e220e1.streamlock.net/canale1/canale1/playlist.m3u8
+#EXTINF:-1 tvg-id="VeraTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Vera TV (1080p) [Not 24/7]
+http://wms.shared.streamshow.it/veratv/mp4:veratv/playlist.m3u8
+#EXTINF:-1 tvg-id="VeraTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Vera TV (Marche) (1080p) [Not 24/7]
+http://wms.shared.streamshow.it/veratv/veratv/playlist.m3u8
+#EXTINF:-1 tvg-id="VideoRola.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Video Rola (1080p)
+https://d3b2epqdk0p7vd.cloudfront.net/out/v1/8a448b5e16384af4a3c8146a7b049c32/index.m3u8
+#EXTINF:-1 tvg-id="VideolinaSardegna.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Videolina (Sardegna) (404p) [Not 24/7]
+http://livestreaming.videolina.it/live/Videolina/playlist.m3u8
+#EXTINF:-1 tvg-id="VisualRadio.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Visual Radio (576p) [Not 24/7]
+http://wms.shared.streamshow.it:1935/visualradio/visualradio/live.m3u8
+#EXTINF:-1 tvg-id="WeddingTV.it@SD" tvg-chno="9000" group-title="Altri Canali IT",Wedding TV
+https://stream.cp.ets-sistemi.it:1936/profservtv/profservtv/playlist.m3u8
+#EXTINF:-1 tvg-id="eTvMarche.it@SD" tvg-chno="9000" group-title="Altri Canali IT",èTv Marche (720p)
+https://live.ipstream.it/etvmarche/etvmarche.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="eTvRete7.it@SD" tvg-chno="9000" group-title="Altri Canali IT",èTv Rete 7 (720p)
+https://live.ipstream.it/etv/etv.stream/playlist.m3u8
