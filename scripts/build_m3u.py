@@ -1,15 +1,23 @@
 import json
 import urllib.request
+from urllib.parse import urlparse
 
-JSON_URL = "https://raw.githubusercontent.com/ZapprTV/channels/main/it/dtt/national.json"
+JSON_URL = "https://raw.githubusercontent.com/ZapprTV/channels/refs/heads/main/it/dtt/national.json"
 LOGO_BASE = "https://raw.githubusercontent.com/ZapprTV/channels/main/logos"
 GROUP_NAME = "DTT Italia"
 
-# Opzionale: se hai un URL EPG in formato XMLTV (.xml o .xml.gz), inseriscilo qui.
-# Lascia vuoto "" se preferisci configurare l'EPG direttamente dentro IPTV Extreme.
+# Opzionale: inserisci qui un URL EPG in formato XMLTV (.xml o .xml.gz) se lo usi.
 EPG_XMLTV_URL = ""
 
-BLOCKED_TYPES = {"iframe", "popup", "redirect", "web", "html"}
+# Tipi che rappresentano pagine web, embed o popup (non flussi video diretti)
+HTML_PAGE_TYPES = {"iframe", "popup", "redirect", "web", "html"}
+
+# Domini noti di pagine web/embed che restituiscono HTML al player
+HTML_PAGE_HOSTS = {
+    "wbd.zappr.stream",
+    "www.discoveryplus.com",
+    "discoveryplus.com",
+}
 
 
 def resolve_logo(logo_val):
@@ -22,23 +30,29 @@ def resolve_logo(logo_val):
     return f"{LOGO_BASE}/{logo_val}.png"
 
 
-def is_direct_playable_stream(item):
+def is_html_or_webpage_stream(item):
     if not isinstance(item, dict):
-        return False
-    if item.get("license"):
-        return False
+        return True
+
     ch_type = str(item.get("type", "")).lower().strip()
-    if ch_type in BLOCKED_TYPES:
-        return False
+    if ch_type in HTML_PAGE_TYPES:
+        return True
+
     url = item.get("url")
-    if not isinstance(url, str):
-        return False
-    clean_url = url.strip()
-    return clean_url.startswith(("http://", "https://"))
+    if not isinstance(url, str) or not url.strip().startswith(("http://", "https://")):
+        return True
 
+    parsed = urlparse(url.strip())
+    host = (parsed.hostname or "").lower()
+    path = (parsed.path or "").lower()
 
-def sort_key(entry):
-    return (entry["lcn_num"], entry["sublcn_num"], entry["name"].lower())
+    if host in HTML_PAGE_HOSTS:
+        return True
+
+    if path.endswith((".html", ".htm")):
+        return True
+
+    return False
 
 
 def parse_lcn(lcn_val):
@@ -46,6 +60,10 @@ def parse_lcn(lcn_val):
         return int(lcn_val)
     except (TypeError, ValueError):
         return 999999
+
+
+def sort_key(entry):
+    return (entry["lcn_num"], entry["sublcn_num"], entry["name"].lower())
 
 
 def main():
@@ -63,7 +81,8 @@ def main():
         base_lcn = ch.get("lcn")
         base_lcn_num = parse_lcn(base_lcn)
 
-        if is_direct_playable_stream(ch):
+        # Mantiene anche i flussi con "license" (es. clearkey), escludendo solo pagine/embed HTML
+        if not is_html_or_webpage_stream(ch):
             entries.append({
                 "lcn_num": base_lcn_num,
                 "sublcn_num": 0,
@@ -76,7 +95,7 @@ def main():
         for sub in ch.get("hbbtv") or []:
             if not isinstance(sub, dict) or "categorySeparator" in sub:
                 continue
-            if is_direct_playable_stream(sub):
+            if not is_html_or_webpage_stream(sub):
                 sub_lcn = sub.get("sublcn")
                 sub_lcn_num = parse_lcn(sub_lcn) if sub_lcn is not None else 1
                 parent_name = str(ch.get("name", "")).strip()
