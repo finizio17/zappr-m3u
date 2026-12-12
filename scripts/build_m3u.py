@@ -31,10 +31,10 @@ def is_direct_playable_stream(item):
     if ch_type in BLOCKED_TYPES:
         return False
     url = item.get("url")
-    if not isinstance(url, str) or not url.startswith(("http://", "https://")):
+    if not isinstance(url, str):
         return False
-    clean_url = url.split("?", 1)[0].lower()
-    return clean_url.endswith((".m3u8", ".mpd"))
+    clean_url = url.strip()
+    return clean_url.startswith(("http://", "https://"))
 
 
 def sort_key(entry):
