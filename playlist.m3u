@@ -3,18 +3,36 @@
 https://d15umi5iaezxgx.cloudfront.net/HBBTV/LA7/DASH/Live.mpd
 #EXTINF:-1 tvg-chno="7.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/la7it.svg" group-title="DTT Italia",LA7 - LA7 Eventi
 https://d15umi5iaezxgx.cloudfront.net/HBBTV/LA7FEED01/DASH/Live.mpd
+#EXTINF:-1 tvg-chno="8" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/tv8.svg" group-title="DTT Italia",TV8
+https://wp5-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09318/stb-dash-fhd-avc/SV09318.mpd?clearkeyPlayer.audioLanguage=it
+#EXTINF:-1 tvg-chno="9" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/nove.svg" group-title="DTT Italia",NOVE
+https://wp8-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09472/stb-dash-fhd-avc/SV09472.mpd
+#EXTINF:-1 tvg-chno="26" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/cielo.svg" group-title="DTT Italia",Cielo
+https://wp9-s-anp33343334-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09711/stb-dash-fhd-avc/SV09711.mpd?clearkeyPlayer.audioLanguage=it
 #EXTINF:-1 tvg-chno="28" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/tv2000.svg" group-title="DTT Italia",TV2000
 https://hls.live2.meride.tv/hls/live/2028947/pu934tjb/playlist.m3u8
 #EXTINF:-1 tvg-chno="29" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/la7cinema.svg" group-title="DTT Italia",LA7 Cinema
 https://d15umi5iaezxgx.cloudfront.net/HBBTV/LA7D/DASH/Live.mpd
+#EXTINF:-1 tvg-chno="31" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/realtime.svg" group-title="DTT Italia",Real Time
+https://wp3-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09319/stb-dash-fhd-avc/SV09319.mpd
 #EXTINF:-1 tvg-chno="32" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/qvc.svg" group-title="DTT Italia",QVC
 https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8
+#EXTINF:-1 tvg-chno="33" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/foodnetwork.svg" group-title="DTT Italia",Food Network
+https://wp7-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09716/stb-dash-fhd-avc/SV09716.mpd
 #EXTINF:-1 tvg-chno="36" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/rtl.svg" group-title="DTT Italia",RTL 102.5
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist.m3u8
+#EXTINF:-1 tvg-chno="38" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/giallo.svg" group-title="DTT Italia",Giallo
+https://wp6-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09717/stb-dash-fhd-avc/SV09717.mpd
 #EXTINF:-1 tvg-chno="47" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/super.svg" group-title="DTT Italia",Super!
 https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist_dvr.m3u8
+#EXTINF:-1 tvg-chno="52" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/dmax.svg" group-title="DTT Italia",DMAX
+https://wp8-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09713/stb-dash-fhd-avc/SV09713.mpd
 #EXTINF:-1 tvg-chno="53" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/casaitalia53.svg" group-title="DTT Italia",Casa Italia 53
 https://liveac915ha.streamcloud.it/channel09/playlist.m3u8
+#EXTINF:-1 tvg-chno="56" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/hgtv.svg" group-title="DTT Italia",HGTV - Home & Garden
+https://wp3-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09718/stb-dash-fhd-avc/SV09718.mpd
+#EXTINF:-1 tvg-chno="59" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/discoveryturbo.svg" group-title="DTT Italia",Discovery Turbo
+https://wp7-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09723/stb-dash-fhd-avc/SV09723.mpd
 #EXTINF:-1 tvg-chno="60" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/sportitalia.svg" group-title="DTT Italia",Sportitalia
 https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/master.m3u8
 #EXTINF:-1 tvg-chno="60.1" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/main/logos/sisolocalcio.svg" group-title="DTT Italia",Sportitalia - SI SoloCalcio
