@@ -1,7 +1,8 @@
-name: Generate M3U from Zappr
+name: Aggiorna playlist M3U ogni 6 ore
 
 on:
   schedule:
+    # Esegue ogni 6 ore (00:00, 06:00, 12:00, 18:00 UTC)
     - cron: "0 */6 * * *"
   workflow_dispatch:
 
@@ -15,22 +16,18 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up Python
+      - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: "3.11"
 
-      - name: Build playlist.m3u
+      - name: Run build_m3u.py
         run: python scripts/build_m3u.py
 
-      - name: Commit and push if changed
+      - name: Commit and push updated playlist.m3u
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
           git add playlist.m3u
-          if git diff --staged --quiet; then
-            echo "Nessuna modifica alla playlist."
-          else
-            git commit -m "chore: aggiorna playlist.m3u"
-            git push
-          fi
+          git diff --staged --quiet || git commit -m "Aggiorna playlist.m3u (auto ogni 6h)"
+          git push
