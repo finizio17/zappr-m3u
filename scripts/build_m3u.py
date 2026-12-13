@@ -5,6 +5,10 @@ STREAMS_M3U_URL = "https://raw.githubusercontent.com/iptv-org/iptv/refs/heads/ma
 EPG_XMLTV_URL = "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"
 
 RAI_LOGO = "https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/3-rai3hd.png"
+RAI3_FALLBACK_URL = "https://raitre3-live.akamaized.net/hls/live/2018002/raitre3/raitre3/playlist.m3u8"
+
+# Se True, accoda in fondo anche gli stream di iptv-org non presenti in BASE_CHANNELS
+INCLUDE_EXTRA_IPTV_ORG = False
 
 # Lista base con ordinamento LCN, tvg-id, loghi e URL di riferimento
 BASE_CHANNELS = [
@@ -102,160 +106,176 @@ BASE_CHANNELS = [
     {"chno": "713", "tvg_id": "", "tvg_name": "Radio Capital TV", "logo": "https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/713-radiocapital.png", "title": "Radio Capital TV", "url": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8", "group": "Nazionali"},
     {"chno": "715", "tvg_id": "", "tvg_name": "M2O TV", "logo": "https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/715-m2o.png", "title": "M2O TV", "url": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8", "group": "Nazionali"},
     {"chno": "772", "tvg_id": "RMC.it", "tvg_name": "Radio Montecarlo TV", "logo": "https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/772-rmc.png", "title": "Radio Montecarlo TV", "url": "https://live03-seg.msr.cdn.mediaset.net/live/ch-bb/bb-clr.isml/manifest_hr.mpd", "group": "Nazionali"},
-    # Fascia 800+ Regionali / Rai 3 TGR (Calabria in evidenza e altre regioni)
+    # Fascia 800+ Regionali / Rai 3 TGR
     {"chno": "801", "tvg_id": "", "tvg_name": "Rai 3 TGR Valle d'Aosta", "logo": RAI_LOGO, "title": "Rai 3 TGR Valle d'Aosta", "url": "", "group": "Regionali TGR"},
     {"chno": "802", "tvg_id": "", "tvg_name": "Rai 3 TGR Piemonte", "logo": RAI_LOGO, "title": "Rai 3 TGR Piemonte", "url": "", "group": "Regionali TGR"},
     {"chno": "803", "tvg_id": "", "tvg_name": "Rai 3 TGR Lombardia", "logo": RAI_LOGO, "title": "Rai 3 TGR Lombardia", "url": "", "group": "Regionali TGR"},
     {"chno": "804", "tvg_id": "", "tvg_name": "Rai 3 TGR Veneto", "logo": RAI_LOGO, "title": "Rai 3 TGR Veneto", "url": "", "group": "Regionali TGR"},
-    {"chno": "805", "tvg_id": "", "tvg_name": "Rai 3 TGR Friuli Venezia Giulia", "logo": RAI_LOGO, "title": "Rai 3 TGR Friuli Venezia Giulia", "url": "", "group": "Regionali TGR"},
-    {"chno": "806", "tvg_id": "", "tvg_name": "Rai 3 TGR Liguria", "logo": RAI_LOGO, "title": "Rai 3 TGR Liguria", "url": "", "group": "Regionali TGR"},
-    {"chno": "807", "tvg_id": "", "tvg_name": "Rai 3 TGR Emilia-Romagna", "logo": RAI_LOGO, "title": "Rai 3 TGR Emilia-Romagna", "url": "", "group": "Regionali TGR"},
-    {"chno": "808", "tvg_id": "", "tvg_name": "Rai 3 TGR Toscana", "logo": RAI_LOGO, "title": "Rai 3 TGR Toscana", "url": "", "group": "Regionali TGR"},
-    {"chno": "809", "tvg_id": "", "tvg_name": "Rai 3 TGR Umbria", "logo": RAI_LOGO, "title": "Rai 3 TGR Umbria", "url": "", "group": "Regionali TGR"},
-    {"chno": "810", "tvg_id": "", "tvg_name": "Rai 3 TGR Marche", "logo": RAI_LOGO, "title": "Rai 3 TGR Marche", "url": "", "group": "Regionali TGR"},
-    {"chno": "811", "tvg_id": "", "tvg_name": "Rai 3 TGR Lazio", "logo": RAI_LOGO, "title": "Rai 3 TGR Lazio", "url": "", "group": "Regionali TGR"},
-    {"chno": "812", "tvg_id": "", "tvg_name": "Rai 3 TGR Abruzzo", "logo": RAI_LOGO, "title": "Rai 3 TGR Abruzzo", "url": "", "group": "Regionali TGR"},
-    {"chno": "813", "tvg_id": "", "tvg_name": "Rai 3 TGR Molise", "logo": RAI_LOGO, "title": "Rai 3 TGR Molise", "url": "", "group": "Regionali TGR"},
-    {"chno": "814", "tvg_id": "", "tvg_name": "Rai 3 TGR Campania", "logo": RAI_LOGO, "title": "Rai 3 TGR Campania", "url": "", "group": "Regionali TGR"},
-    {"chno": "815", "tvg_id": "", "tvg_name": "Rai 3 TGR Puglia", "logo": RAI_LOGO, "title": "Rai 3 TGR Puglia", "url": "", "group": "Regionali TGR"},
-    {"chno": "816", "tvg_id": "", "tvg_name": "Rai 3 TGR Basilicata", "logo": RAI_LOGO, "title": "Rai 3 TGR Basilicata", "url": "", "group": "Regionali TGR"},
-    {"chno": "817", "tvg_id": "", "tvg_name": "Rai 3 TGR Calabria", "logo": RAI_LOGO, "title": "Rai 3 TGR Calabria", "url": "", "group": "Calabria"},
-    {"chno": "818", "tvg_id": "", "tvg_name": "Rai 3 TGR Sicilia", "logo": RAI_LOGO, "title": "Rai 3 TGR Sicilia", "url": "", "group": "Regionali TGR"},
+    {"chno": "805", "tvg_id": "", "tvg_name": "Rai 3 TGR Friuli-Venezia Giulia", "logo": RAI_LOGO, "title": "Rai 3 TGR Friuli-Venezia Giulia", "url": "", "group": "Regionali TGR"},
+    {"chno": "806", "tvg_id": "", "tvg_name": "Rai 3 TGR Trentino-Alto Adige", "logo": RAI_LOGO, "title": "Rai 3 TGR Trentino-Alto Adige", "url": "", "group": "Regionali TGR"},
+    {"chno": "807", "tvg_id": "", "tvg_name": "Rai 3 TGR Liguria", "logo": RAI_LOGO, "title": "Rai 3 TGR Liguria", "url": "", "group": "Regionali TGR"},
+    {"chno": "808", "tvg_id": "", "tvg_name": "Rai 3 TGR Emilia-Romagna", "logo": RAI_LOGO, "title": "Rai 3 TGR Emilia-Romagna", "url": "", "group": "Regionali TGR"},
+    {"chno": "809", "tvg_id": "", "tvg_name": "Rai 3 TGR Toscana", "logo": RAI_LOGO, "title": "Rai 3 TGR Toscana", "url": "", "group": "Regionali TGR"},
+    {"chno": "810", "tvg_id": "", "tvg_name": "Rai 3 TGR Umbria", "logo": RAI_LOGO, "title": "Rai 3 TGR Umbria", "url": "", "group": "Regionali TGR"},
+    {"chno": "811", "tvg_id": "", "tvg_name": "Rai 3 TGR Marche", "logo": RAI_LOGO, "title": "Rai 3 TGR Marche", "url": "", "group": "Regionali TGR"},
+    {"chno": "812", "tvg_id": "", "tvg_name": "Rai 3 TGR Lazio", "logo": RAI_LOGO, "title": "Rai 3 TGR Lazio", "url": "", "group": "Regionali TGR"},
+    {"chno": "813", "tvg_id": "", "tvg_name": "Rai 3 TGR Abruzzo", "logo": RAI_LOGO, "title": "Rai 3 TGR Abruzzo", "url": "", "group": "Regionali TGR"},
+    {"chno": "814", "tvg_id": "", "tvg_name": "Rai 3 TGR Molise", "logo": RAI_LOGO, "title": "Rai 3 TGR Molise", "url": "", "group": "Regionali TGR"},
+    {"chno": "815", "tvg_id": "", "tvg_name": "Rai 3 TGR Campania", "logo": RAI_LOGO, "title": "Rai 3 TGR Campania", "url": "", "group": "Regionali TGR"},
+    {"chno": "816", "tvg_id": "", "tvg_name": "Rai 3 TGR Puglia", "logo": RAI_LOGO, "title": "Rai 3 TGR Puglia", "url": "", "group": "Regionali TGR"},
+    {"chno": "817", "tvg_id": "", "tvg_name": "Rai 3 TGR Calabria", "logo": RAI_LOGO, "title": "Rai 3 TGR Calabria", "url": "", "group": "Regionali TGR"},
+    {"chno": "818", "tvg_id": "", "tvg_name": "Rai 3 TGR Basilicata", "logo": RAI_LOGO, "title": "Rai 3 TGR Basilicata", "url": "", "group": "Regionali TGR"},
     {"chno": "819", "tvg_id": "", "tvg_name": "Rai 3 TGR Sardegna", "logo": RAI_LOGO, "title": "Rai 3 TGR Sardegna", "url": "", "group": "Regionali TGR"},
-    {"chno": "820", "tvg_id": "", "tvg_name": "Rai Südtirol", "logo": RAI_LOGO, "title": "Rai Südtirol", "url": "", "group": "Regionali TGR"},
+    {"chno": "820", "tvg_id": "", "tvg_name": "Rai 3 TGR Sicilia", "logo": RAI_LOGO, "title": "Rai 3 TGR Sicilia", "url": "", "group": "Regionali TGR"},
 ]
-
-INCLUDE_EXTRA_IPTV_ORG = False
 
 
 def norm_key(text: str) -> str:
-    s = (text or "").lower().strip()
-    s = re.sub(r"\b(hd|fhd|sd|it|italia|tv|tgr|rai\s*3)\b", " ", s)
-    s = re.sub(r"[^a-z0-9]+", " ", s)
-    return re.sub(r"\s+", " ", s).strip()
+    if not text:
+        return ""
+    s = text.lower()
+    s = re.sub(r"\b(hd|fhd|uhd|4k|tgr|rai\s*3|canale)\b", " ", s)
+    s = re.sub(r"[^a-z0-9]+", "", s)
+    return s
 
 
-def fetch_iptv_org_streams():
-    req = urllib.request.Request(STREAMS_M3U_URL, headers={"User-Agent": "Mozilla/5.0"})
+def parse_extinf_attrs(extinf_line: str) -> dict:
+    attrs = {}
+    for m in re.finditer(r'([a-zA-Z0-9_-]+)="([^"]*)"', extinf_line):
+        attrs[m.group(1)] = m.group(2)
+    comma_idx = extinf_line.rfind(",")
+    attrs["title"] = extinf_line[comma_idx + 1 :].strip() if comma_idx != -1 else ""
+    return attrs
+
+
+def fetch_iptv_org_streams(url: str) -> list[dict]:
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=30) as resp:
-        content = resp.read().decode("utf-8", errors="replace")
+        raw_text = resp.read().decode("utf-8", errors="replace")
 
-    by_key = {}
-    all_entries = []
+    entries = []
     current_extinf = None
-
-    for line in content.splitlines():
+    for line in raw_text.splitlines():
         line = line.strip()
         if not line:
             continue
         if line.startswith("#EXTINF:"):
             current_extinf = line
-        elif line.startswith(("http://", "https://")) and current_extinf:
-            parts = current_extinf.split(",", 1)
-            attrs = parts[0]
-            title = parts[1].strip() if len(parts) > 1 else "Canale"
-
-            tvg_id_m = re.search(r'tvg-id="([^"]*)"', attrs)
-            tvg_logo_m = re.search(r'tvg-logo="([^"]*)"', attrs)
-            tvg_id = tvg_id_m.group(1).strip() if tvg_id_m else ""
-            tvg_logo = tvg_logo_m.group(1).strip() if tvg_logo_m else ""
-
-            entry = {
-                "title": title,
-                "tvg_id": tvg_id,
-                "tvg_logo": tvg_logo,
+        elif not line.startswith("#") and current_extinf:
+            attrs = parse_extinf_attrs(current_extinf)
+            entries.append({
+                "tvg_id": attrs.get("tvg-id", ""),
+                "tvg_name": attrs.get("tvg-name", ""),
+                "logo": attrs.get("tvg-logo", ""),
+                "group": attrs.get("group-title", ""),
+                "title": attrs.get("title", ""),
                 "url": line,
-            }
-            all_entries.append(entry)
-
-            for cand in (title, tvg_id):
-                k = norm_key(cand)
-                if k and k not in by_key:
-                    by_key[k] = entry
-
+            })
             current_extinf = None
+    return entries
 
-    return by_key, all_entries
+
+def find_match(item: dict, external_entries: list[dict]) -> dict | None:
+    target_id = (item.get("tvg_id") or "").strip().lower()
+    if target_id:
+        for ext in external_entries:
+            if (ext.get("tvg_id") or "").strip().lower() == target_id and ext.get("url"):
+                return ext
+
+    candidates = [
+        norm_key(item.get("tvg_name", "")),
+        norm_key(item.get("title", "")),
+    ]
+    candidates = [c for c in candidates if c]
+
+    for ext in external_entries:
+        if not ext.get("url"):
+            continue
+        ext_keys = {
+            norm_key(ext.get("tvg_name", "")),
+            norm_key(ext.get("title", "")),
+            norm_key(ext.get("tvg_id", "")),
+        }
+        ext_keys.discard("")
+        if any(c in ext_keys for c in candidates):
+            return ext
+
+    return None
 
 
-def format_channel_block(chno, tvg_id, tvg_name, logo, group, title, url):
-    attrs = []
-    if chno:
-        attrs.append(f'tvg-chno="{chno}"')
-    if tvg_id:
-        attrs.append(f'tvg-id="{tvg_id}"')
-    if tvg_name:
-        attrs.append(f'tvg-name="{tvg_name}"')
-    if logo:
-        attrs.append(f'tvg-logo="{logo}"')
-    if group:
-        attrs.append(f'group-title="{group}"')
-
-    attr_str = " " + " ".join(attrs) if attrs else ""
-    clean_title = str(title).replace(",", " ").strip()
-    return [
-        f"#EXTINF:-1{attr_str},{clean_title}",
+def format_channel_block(chno: str, tvg_id: str, tvg_name: str, logo: str, group: str, title: str, url: str) -> str:
+    id_part = f' tvg-id="{tvg_id}"' if tvg_id else ""
+    logo_part = f' tvg-logo="{logo}"' if logo else ""
+    group_part = f' group-title="{group}"' if group else ""
+    extinf = f'#EXTINF:-1 tvg-chno="{chno}"{id_part} tvg-name="{tvg_name}"{logo_part}{group_part},{title}'
+    return "\n".join([
+        extinf,
         "#EXTSIZE: Medium",
         "#EXTVLCOPT:http-user-agent=HbbTV/1.6.1",
-        url.strip(),
-        "",
-    ]
+        url,
+    ])
 
 
-def main():
-    by_key, all_entries = fetch_iptv_org_streams()
-    lines = [f'#EXTM3U x-tvg-url="{EPG_XMLTV_URL}"']
+def main() -> None:
+    try:
+        external_entries = fetch_iptv_org_streams(STREAMS_M3U_URL)
+    except Exception as exc:
+        print(f"Avviso: impossibile scaricare streams/it.m3u ({exc}), uso solo BASE_CHANNELS.")
+        external_entries = []
+
+    blocks = [f'#EXTM3U url-tvg="{EPG_XMLTV_URL}"']
     used_urls = set()
 
     for item in BASE_CHANNELS:
-        matched = None
-        for cand in (item["tvg_name"], item["title"], item["tvg_id"]):
-            k = norm_key(cand)
-            if k and k in by_key:
-                matched = by_key[k]
-                break
-
-        final_url = matched["url"] if (matched and matched.get("url")) else item["url"]
+        matched = find_match(item, external_entries)
+        final_url = matched["url"] if (matched and matched.get("url")) else item.get("url", "")
+        if not final_url and str(item.get("chno", "")).startswith("8"):
+            final_url = RAI3_FALLBACK_URL
         if not final_url:
             continue
 
-        final_logo = item["logo"] or (matched["tvg_logo"] if matched else "")
-        used_urls.add(final_url)
-        if item["url"]:
-            used_urls.add(item["url"])
+        final_logo = item.get("logo") or (matched.get("logo") if matched else "") or ""
+        final_tvg_id = item.get("tvg_id") or (matched.get("tvg_id") if matched else "") or ""
+        final_tvg_name = item.get("tvg_name") or item.get("title") or "Canale"
+        final_title = item.get("title") or final_tvg_name
+        final_group = item.get("group") or "Nazionali"
 
-        lines.extend(
-            format_channel_block(
-                chno=item["chno"],
-                tvg_id=item["tvg_id"],
-                tvg_name=item["tvg_name"],
-                logo=final_logo,
-                group=item["group"],
-                title=item["title"],
-                url=final_url,
-            )
-        )
+        blocks.append(format_channel_block(
+            chno=str(item["chno"]),
+            tvg_id=final_tvg_id,
+            tvg_name=final_tvg_name,
+            logo=final_logo,
+            group=final_group,
+            title=final_title,
+            url=final_url,
+        ))
+        used_urls.add(final_url)
 
     if INCLUDE_EXTRA_IPTV_ORG:
-        next_chno = 850
-        for extra in all_entries:
-            if extra["url"] in used_urls:
+        next_chno = 900
+        for ext in external_entries:
+            ext_url = ext.get("url", "")
+            if not ext_url or ext_url in used_urls:
                 continue
-            lines.extend(
-                format_channel_block(
-                    chno=str(next_chno),
-                    tvg_id=extra["tvg_id"],
-                    tvg_name=extra["title"],
-                    logo=extra["tvg_logo"],
-                    group="Extra IPTV-Org",
-                    title=extra["title"],
-                    url=extra["url"],
-                )
-            )
+            title = ext.get("title") or ext.get("tvg_name") or "Canale Extra"
+            tvg_name = ext.get("tvg_name") or title
+            blocks.append(format_channel_block(
+                chno=str(next_chno),
+                tvg_id=ext.get("tvg_id", ""),
+                tvg_name=tvg_name,
+                logo=ext.get("logo", ""),
+                group="Extra",
+                title=title,
+                url=ext_url,
+            ))
+            used_urls.add(ext_url)
             next_chno += 1
 
+    output_text = "\n\n".join(blocks) + "\n"
     with open("playlist.m3u", "w", encoding="utf-8") as f:
-        f.write("\n".join(lines).strip() + "\n")
+        f.write(output_text)
+
+    print(f"Generata playlist.m3u con {len(blocks) - 1} canali.")
 
 
 if __name__ == "__main__":
